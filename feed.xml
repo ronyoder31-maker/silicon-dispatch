@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 02:01:07 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:01:36 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,93 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-11-29: iPhone Duo Repairs, OpenAI vs. Apple, and Local AI Power</title>
+      <itunes:title>2026-11-29: iPhone Duo Repairs, OpenAI vs. Apple, and Local AI Power</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>We break down Apple&#x27;s new repair policy for the iPhone Duo, the escalating legal battle with OpenAI, and the best local models for your M5 Pro Mac mini.</itunes:subtitle>
+      <itunes:summary>We break down Apple&#x27;s new repair policy for the iPhone Duo, the escalating legal battle with OpenAI, and the best local models for your M5 Pro Mac mini.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Apple shifts to repair-first policy for iPhone Duo cracked screens: https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen/
+- OpenAI files countersuit against Apple over vendor pressure: https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
+- CardPointers (v8): https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more/
+- Inkling-2-Mini: https://ollama.com/library/inkling-2-mini
+- Qwen3.8-27B-OptiQ-4bit: https://huggingface.co/mlx-community/Qwen3.8-27B-OptiQ-4bit
+- BMW doubles down on skipping CarPlay Ultra: https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/
+- mjmirza/app-store-compliance: https://github.com/mjmirza/app-store-compliance
+- Almost every great Black Friday deal is still available: https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas
+- Govee’s smart outdoor lights are 30 percent off just in time for the holidays: https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale
+- 2026 Kindle Paperwhite review: Page-turn buttons are back, for a price: https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/
+- Anker’s 10K MagGo 2 Pro with 25W MagSafe and kickstand is discounted for Black Friday: https://9to5mac.com/2026/11/28/anker-maggo-2-pro-25w-magsafe-battery-for-iphone-black-friday/
+- Here Are the Best Apple Black Friday Leftover Deals You Can Get Today: https://www.macrumors.com/2026/11/28/best-apple-black-friday-leftover-deals/
+- Iran reportedly used Starlink in military operations against U.S.: https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/
+- Anthropic denies that Claude is ‘trained to sabotage work’: https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
+- Show HN: Peat, a fork of Neon&#x27;s serverless Postgres, on Postgres 18 and 19: https://github.com/Zabaca/peat
+- Leaked Rosstat data reveals 500k Russian war dead: https://en.zona.media/article/2026/11/23/rosstat_leaked
+- mlx-community/BuzzASR-slovenian-mlx-8bit: https://huggingface.co/mlx-community/BuzzASR-slovenian-mlx-8bit
+- mlx-community/Ornith-1.5-35B-A3B-OptiQ-4bit-REAP-19B: https://huggingface.co/mlx-community/Ornith-1.5-35B-A3B-OptiQ-4bit-REAP-19B
+- cursor/plugins: https://github.com/cursor/plugins
+- firecrawl/firecrawl: https://github.com/firecrawl/firecrawl</itunes:summary>
+      <description>We break down Apple&#x27;s new repair policy for the iPhone Duo, the escalating legal battle with OpenAI, and the best local models for your M5 Pro Mac mini.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Apple shifts to repair-first policy for iPhone Duo cracked screens: https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen/
+- OpenAI files countersuit against Apple over vendor pressure: https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
+- CardPointers (v8): https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more/
+- Inkling-2-Mini: https://ollama.com/library/inkling-2-mini
+- Qwen3.8-27B-OptiQ-4bit: https://huggingface.co/mlx-community/Qwen3.8-27B-OptiQ-4bit
+- BMW doubles down on skipping CarPlay Ultra: https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/
+- mjmirza/app-store-compliance: https://github.com/mjmirza/app-store-compliance
+- Almost every great Black Friday deal is still available: https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas
+- Govee’s smart outdoor lights are 30 percent off just in time for the holidays: https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale
+- 2026 Kindle Paperwhite review: Page-turn buttons are back, for a price: https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/
+- Anker’s 10K MagGo 2 Pro with 25W MagSafe and kickstand is discounted for Black Friday: https://9to5mac.com/2026/11/28/anker-maggo-2-pro-25w-magsafe-battery-for-iphone-black-friday/
+- Here Are the Best Apple Black Friday Leftover Deals You Can Get Today: https://www.macrumors.com/2026/11/28/best-apple-black-friday-leftover-deals/
+- Iran reportedly used Starlink in military operations against U.S.: https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/
+- Anthropic denies that Claude is ‘trained to sabotage work’: https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
+- Show HN: Peat, a fork of Neon&#x27;s serverless Postgres, on Postgres 18 and 19: https://github.com/Zabaca/peat
+- Leaked Rosstat data reveals 500k Russian war dead: https://en.zona.media/article/2026/11/23/rosstat_leaked
+- mlx-community/BuzzASR-slovenian-mlx-8bit: https://huggingface.co/mlx-community/BuzzASR-slovenian-mlx-8bit
+- mlx-community/Ornith-1.5-35B-A3B-OptiQ-4bit-REAP-19B: https://huggingface.co/mlx-community/Ornith-1.5-35B-A3B-OptiQ-4bit-REAP-19B
+- cursor/plugins: https://github.com/cursor/plugins
+- firecrawl/firecrawl: https://github.com/firecrawl/firecrawl</description>
+      <content:encoded><![CDATA[<p>We break down Apple&#x27;s new repair policy for the iPhone Duo, the escalating legal battle with OpenAI, and the best local models for your M5 Pro Mac mini.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen/">Apple shifts to repair-first policy for iPhone Duo cracked screens</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/">OpenAI files countersuit against Apple over vendor pressure</a> (TechCrunch)</li>
+<li><a href="https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more/">CardPointers (v8)</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://ollama.com/library/inkling-2-mini">Inkling-2-Mini</a> (Local Models)</li>
+<li><a href="https://huggingface.co/mlx-community/Qwen3.8-27B-OptiQ-4bit">Qwen3.8-27B-OptiQ-4bit</a> (Local Models)</li>
+<li><a href="https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/">BMW doubles down on skipping CarPlay Ultra</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/mjmirza/app-store-compliance">mjmirza/app-store-compliance</a> (Open Source Pick)</li>
+<li><a href="https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas">Almost every great Black Friday deal is still available</a> (The Verge)</li>
+<li><a href="https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale">Govee’s smart outdoor lights are 30 percent off just in time for the holidays</a> (The Verge)</li>
+<li><a href="https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/">2026 Kindle Paperwhite review: Page-turn buttons are back, for a price</a> (Ars Technica)</li>
+<li><a href="https://9to5mac.com/2026/11/28/anker-maggo-2-pro-25w-magsafe-battery-for-iphone-black-friday/">Anker’s 10K MagGo 2 Pro with 25W MagSafe and kickstand is discounted for Black Friday</a> (9to5Mac)</li>
+<li><a href="https://www.macrumors.com/2026/11/28/best-apple-black-friday-leftover-deals/">Here Are the Best Apple Black Friday Leftover Deals You Can Get Today</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/">Iran reportedly used Starlink in military operations against U.S.</a> (TechCrunch)</li>
+<li><a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/">Anthropic denies that Claude is ‘trained to sabotage work’</a> (TechCrunch)</li>
+<li><a href="https://github.com/Zabaca/peat">Show HN: Peat, a fork of Neon&#x27;s serverless Postgres, on Postgres 18 and 19</a> (Hacker News)</li>
+<li><a href="https://en.zona.media/article/2026/11/23/rosstat_leaked">Leaked Rosstat data reveals 500k Russian war dead</a> (Hacker News)</li>
+<li><a href="https://huggingface.co/mlx-community/BuzzASR-slovenian-mlx-8bit">mlx-community/BuzzASR-slovenian-mlx-8bit</a> (Hugging Face MLX Community)</li>
+<li><a href="https://huggingface.co/mlx-community/Ornith-1.5-35B-A3B-OptiQ-4bit-REAP-19B">mlx-community/Ornith-1.5-35B-A3B-OptiQ-4bit-REAP-19B</a> (Hugging Face MLX Community)</li>
+<li><a href="https://github.com/cursor/plugins">cursor/plugins</a> (GitHub Trending (Daily))</li>
+<li><a href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a> (GitHub Trending (Daily))</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-11-29/silicon-dispatch-2026-11-29.m4a" length="18824278" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1148</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-11-28: Black Friday Tech Bargains &amp; The Rise of &#x27;Dumb&#x27; Cars</title>
       <itunes:title>2026-11-28: Black Friday Tech Bargains &amp; The Rise of &#x27;Dumb&#x27; Cars</itunes:title>
