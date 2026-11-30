@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 02:01:36 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 02:01:41 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,90 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-11-30: Cyber Monday Tech Deals, RuneScape Breach, and the iPod Nano iOS Hack</title>
+      <itunes:title>2026-11-30: Cyber Monday Tech Deals, RuneScape Breach, and the iPod Nano iOS Hack</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>We break down the best post-Black Friday tech deals, the latest security breach at Jagex, and a wild project that brings iOS to the iPod Nano.</itunes:subtitle>
+      <itunes:summary>We break down the best post-Black Friday tech deals, the latest security breach at Jagex, and a wild project that brings iOS to the iPod Nano.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- RuneScape breached, dev says change your password ASAP: https://www.theverge.com/tech/1045947/runescape-breach
+- Jensen Huang scheduled to testify before Congress this week: https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week
+- AutoClip: https://github.com/zhouxiaoka/autoclip
+- SenseNova-U1.6-8B-MoT: https://huggingface.co/mlx-community/SenseNova-U1.6-8B-MoT-4step-4bit
+- iPod Nano Can Finally Run iOS: https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios/
+- AirPods Max 2 Cyber Monday Deal: https://www.macrumors.com/2026/11/29/airpods-max-2-cyber-monday/
+- rediwm: https://github.com/oxydizer/rediwm
+- The best Cyber Monday deals you can already shop: https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas
+- Review: VisionQuest is a satisfying end to WandaVision trilogy: https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/
+- These US states recently said ‘no’ to Apple Wallet driver’s licenses: https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses/
+- These are the best AirPods deals for Black Friday: https://9to5mac.com/2026/11/29/airpods-pro-black-friday-deals-pirces/
+- Best Apple Cyber Monday Deals: Record Low Prices on AirPods, Macs, and More: https://www.macrumors.com/2026/11/29/best-cyber-week-apple-deals/
+- India’s Astrobase raises $75M to build SpaceX-style reusable rockets: https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/
+- From smart contact lenses to smart bandages, tech is getting closer to the human body: https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/
+- Claude and I Found a Dwarf Planet Candidate: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate
+- Porting Old Llamasoft Games to iOS: https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/
+- mlx-community/SenseNova-U1.6-8B-MoT-4step-8bit: https://huggingface.co/mlx-community/SenseNova-U1.6-8B-MoT-4step-8bit
+- nginx/nginx: https://github.com/nginx/nginx
+- openvinotoolkit/openvino: https://github.com/openvinotoolkit/openvino</itunes:summary>
+      <description>We break down the best post-Black Friday tech deals, the latest security breach at Jagex, and a wild project that brings iOS to the iPod Nano.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- RuneScape breached, dev says change your password ASAP: https://www.theverge.com/tech/1045947/runescape-breach
+- Jensen Huang scheduled to testify before Congress this week: https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week
+- AutoClip: https://github.com/zhouxiaoka/autoclip
+- SenseNova-U1.6-8B-MoT: https://huggingface.co/mlx-community/SenseNova-U1.6-8B-MoT-4step-4bit
+- iPod Nano Can Finally Run iOS: https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios/
+- AirPods Max 2 Cyber Monday Deal: https://www.macrumors.com/2026/11/29/airpods-max-2-cyber-monday/
+- rediwm: https://github.com/oxydizer/rediwm
+- The best Cyber Monday deals you can already shop: https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas
+- Review: VisionQuest is a satisfying end to WandaVision trilogy: https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/
+- These US states recently said ‘no’ to Apple Wallet driver’s licenses: https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses/
+- These are the best AirPods deals for Black Friday: https://9to5mac.com/2026/11/29/airpods-pro-black-friday-deals-pirces/
+- Best Apple Cyber Monday Deals: Record Low Prices on AirPods, Macs, and More: https://www.macrumors.com/2026/11/29/best-cyber-week-apple-deals/
+- India’s Astrobase raises $75M to build SpaceX-style reusable rockets: https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/
+- From smart contact lenses to smart bandages, tech is getting closer to the human body: https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/
+- Claude and I Found a Dwarf Planet Candidate: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate
+- Porting Old Llamasoft Games to iOS: https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/
+- mlx-community/SenseNova-U1.6-8B-MoT-4step-8bit: https://huggingface.co/mlx-community/SenseNova-U1.6-8B-MoT-4step-8bit
+- nginx/nginx: https://github.com/nginx/nginx
+- openvinotoolkit/openvino: https://github.com/openvinotoolkit/openvino</description>
+      <content:encoded><![CDATA[<p>We break down the best post-Black Friday tech deals, the latest security breach at Jagex, and a wild project that brings iOS to the iPod Nano.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.theverge.com/tech/1045947/runescape-breach">RuneScape breached, dev says change your password ASAP</a> (The Verge)</li>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week">Jensen Huang scheduled to testify before Congress this week</a> (The Verge)</li>
+<li><a href="https://github.com/zhouxiaoka/autoclip">AutoClip</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://huggingface.co/mlx-community/SenseNova-U1.6-8B-MoT-4step-4bit">SenseNova-U1.6-8B-MoT</a> (Local Models)</li>
+<li><a href="https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios/">iPod Nano Can Finally Run iOS</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://www.macrumors.com/2026/11/29/airpods-max-2-cyber-monday/">AirPods Max 2 Cyber Monday Deal</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/oxydizer/rediwm">rediwm</a> (Open Source Pick)</li>
+<li><a href="https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas">The best Cyber Monday deals you can already shop</a> (The Verge)</li>
+<li><a href="https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/">Review: VisionQuest is a satisfying end to WandaVision trilogy</a> (Ars Technica)</li>
+<li><a href="https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses/">These US states recently said ‘no’ to Apple Wallet driver’s licenses</a> (9to5Mac)</li>
+<li><a href="https://9to5mac.com/2026/11/29/airpods-pro-black-friday-deals-pirces/">These are the best AirPods deals for Black Friday</a> (9to5Mac)</li>
+<li><a href="https://www.macrumors.com/2026/11/29/best-cyber-week-apple-deals/">Best Apple Cyber Monday Deals: Record Low Prices on AirPods, Macs, and More</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/">India’s Astrobase raises $75M to build SpaceX-style reusable rockets</a> (TechCrunch)</li>
+<li><a href="https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/">From smart contact lenses to smart bandages, tech is getting closer to the human body</a> (TechCrunch)</li>
+<li><a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate">Claude and I Found a Dwarf Planet Candidate</a> (Hacker News)</li>
+<li><a href="https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/">Porting Old Llamasoft Games to iOS</a> (Hacker News)</li>
+<li><a href="https://huggingface.co/mlx-community/SenseNova-U1.6-8B-MoT-4step-8bit">mlx-community/SenseNova-U1.6-8B-MoT-4step-8bit</a> (Hugging Face MLX Community)</li>
+<li><a href="https://github.com/nginx/nginx">nginx/nginx</a> (GitHub Trending (Daily))</li>
+<li><a href="https://github.com/openvinotoolkit/openvino">openvinotoolkit/openvino</a> (GitHub Trending (Daily))</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-11-30/silicon-dispatch-2026-11-30.m4a" length="19209363" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1172</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-11-29: iPhone Duo Repairs, OpenAI vs. Apple, and Local AI Power</title>
       <itunes:title>2026-11-29: iPhone Duo Repairs, OpenAI vs. Apple, and Local AI Power</itunes:title>
