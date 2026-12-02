@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 02:01:21 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:01:09 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,57 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-02: Jensen Huang&#x27;s Capitol Hill Gauntlet &amp; The Claude Watch Revolution</title>
+      <itunes:title>2026-12-02: Jensen Huang&#x27;s Capitol Hill Gauntlet &amp; The Claude Watch Revolution</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>Nvidia&#x27;s CEO faces Congress, Anthropic brings AI to the wrist, and we explore the latest in local LLM tools for your M5 Pro Mac mini.</itunes:subtitle>
+      <itunes:summary>Nvidia&#x27;s CEO faces Congress, Anthropic brings AI to the wrist, and we explore the latest in local LLM tools for your M5 Pro Mac mini.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Jensen Huang&#x27;s congressional gauntlet is just getting started: https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill
+- Anthropic launches Claude app for Apple Watch: https://www.macrumors.com/2026/12/01/claude-app-apple-watch/
+- Congress passes Bipartisan American Affordability and Jobs Act (BAAJA): https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers
+- Stitch Skills: https://github.com/google-labs-code/stitch-skills
+- MiMo-V2.6-Distill-Qwen-9B: https://ollama.com/library/mimo-v2.6
+- LFM3-Omni: https://ollama.com/library/lfm3-omni
+- Honda to support Apple Wallet Car Keys: https://9to5mac.com/2026/12/01/car-keys-in-apple-wallet-coming-to-major-new-vehicle-brand-soon/
+- Apple loses appeal in Apple Pay antitrust case: https://9to5mac.com/2026/12/01/apple-loses-bid-to-appeal-class-certification-in-apple-pay-antitrust-case/</itunes:summary>
+      <description>Nvidia&#x27;s CEO faces Congress, Anthropic brings AI to the wrist, and we explore the latest in local LLM tools for your M5 Pro Mac mini.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Jensen Huang&#x27;s congressional gauntlet is just getting started: https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill
+- Anthropic launches Claude app for Apple Watch: https://www.macrumors.com/2026/12/01/claude-app-apple-watch/
+- Congress passes Bipartisan American Affordability and Jobs Act (BAAJA): https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers
+- Stitch Skills: https://github.com/google-labs-code/stitch-skills
+- MiMo-V2.6-Distill-Qwen-9B: https://ollama.com/library/mimo-v2.6
+- LFM3-Omni: https://ollama.com/library/lfm3-omni
+- Honda to support Apple Wallet Car Keys: https://9to5mac.com/2026/12/01/car-keys-in-apple-wallet-coming-to-major-new-vehicle-brand-soon/
+- Apple loses appeal in Apple Pay antitrust case: https://9to5mac.com/2026/12/01/apple-loses-bid-to-appeal-class-certification-in-apple-pay-antitrust-case/</description>
+      <content:encoded><![CDATA[<p>Nvidia&#x27;s CEO faces Congress, Anthropic brings AI to the wrist, and we explore the latest in local LLM tools for your M5 Pro Mac mini.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill">Jensen Huang&#x27;s congressional gauntlet is just getting started</a> (The Verge)</li>
+<li><a href="https://www.macrumors.com/2026/12/01/claude-app-apple-watch/">Anthropic launches Claude app for Apple Watch</a> (MacRumors)</li>
+<li><a href="https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers">Congress passes Bipartisan American Affordability and Jobs Act (BAAJA)</a> (The Verge)</li>
+<li><a href="https://github.com/google-labs-code/stitch-skills">Stitch Skills</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://ollama.com/library/mimo-v2.6">MiMo-V2.6-Distill-Qwen-9B</a> (Local Models)</li>
+<li><a href="https://ollama.com/library/lfm3-omni">LFM3-Omni</a> (Local Models)</li>
+<li><a href="https://9to5mac.com/2026/12/01/car-keys-in-apple-wallet-coming-to-major-new-vehicle-brand-soon/">Honda to support Apple Wallet Car Keys</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://9to5mac.com/2026/12/01/apple-loses-bid-to-appeal-class-certification-in-apple-pay-antitrust-case/">Apple loses appeal in Apple Pay antitrust case</a> (Apple Silicon &amp; Mac)</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-02/silicon-dispatch-2026-12-02.m4a" length="18571432" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1132</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-01: Anthropic&#x27;s AI Pause, Apple&#x27;s Legal Escalation, and Cyber Monday Final Call</title>
       <itunes:title>2026-12-01: Anthropic&#x27;s AI Pause, Apple&#x27;s Legal Escalation, and Cyber Monday Final Call</itunes:title>
