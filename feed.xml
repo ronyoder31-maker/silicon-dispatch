@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 02:01:09 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:01:05 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,90 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-03: Gemini 4 Live, iPhone Duo Repair Woes, and Agentic Coding in FileMaker</title>
+      <itunes:title>2026-12-03: Gemini 4 Live, iPhone Duo Repair Woes, and Agentic Coding in FileMaker</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>Google&#x27;s new voice model launches, Apple faces parts shortages for the iPhone Duo, and Claris brings AI coding agents to FileMaker Pro.</itunes:subtitle>
+      <itunes:summary>Google&#x27;s new voice model launches, Apple faces parts shortages for the iPhone Duo, and Claris brings AI coding agents to FileMaker Pro.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Google launches Gemini 4 Live with proactive video and 3x speed boost: https://www.theverge.com/tech/1048977/google-gemini-4-live-launch
+- Apple Stores facing replacement part shortages for iPhone Duo: https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/
+- Claris Agentic Development Kit: https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/
+- flint-1.1: https://ollama.com/library/flint-1.1
+- Proton Mail adds encrypted search to iOS: https://9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios/
+- HomeView backordered until February: https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february/
+- mvanhorn/last30days-skill: https://github.com/mvanhorn/last30days-skill
+- GameStop is auctioning off the ‘Game Informer Vault’: https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction
+- The iPhone Duo might have more hinge issues: https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs
+- Our 24 favorite Michael Caine performances: https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/
+- Independent testing shows Army detonation didn’t spread lead through Iowa: https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/
+- 9to5Mac Daily: December 2, 2026 – Spotify Wrapped, more: https://9to5mac.com/2026/12/02/daily-december-2-2026/
+- CARROT Weather Adds Almanac for Personal Weather History: https://www.macrumors.com/2026/12/02/carrot-weather-almanac/
+- Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed: https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/
+- After a year of tinkering, my factory is finally running smoothly: https://twitter.com/Steve_Yegge/status/2127977854944288923
+- Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html
+- mlx-community/Qwen3-Embedding-8B-bf16: https://huggingface.co/mlx-community/Qwen3-Embedding-8B-bf16
+- mlx-community/Qwen3-Embedding-4B-bf16: https://huggingface.co/mlx-community/Qwen3-Embedding-4B-bf16
+- Tracer-Cloud/opensre: https://github.com/Tracer-Cloud/opensre</itunes:summary>
+      <description>Google&#x27;s new voice model launches, Apple faces parts shortages for the iPhone Duo, and Claris brings AI coding agents to FileMaker Pro.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Google launches Gemini 4 Live with proactive video and 3x speed boost: https://www.theverge.com/tech/1048977/google-gemini-4-live-launch
+- Apple Stores facing replacement part shortages for iPhone Duo: https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/
+- Claris Agentic Development Kit: https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/
+- flint-1.1: https://ollama.com/library/flint-1.1
+- Proton Mail adds encrypted search to iOS: https://9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios/
+- HomeView backordered until February: https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february/
+- mvanhorn/last30days-skill: https://github.com/mvanhorn/last30days-skill
+- GameStop is auctioning off the ‘Game Informer Vault’: https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction
+- The iPhone Duo might have more hinge issues: https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs
+- Our 24 favorite Michael Caine performances: https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/
+- Independent testing shows Army detonation didn’t spread lead through Iowa: https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/
+- 9to5Mac Daily: December 2, 2026 – Spotify Wrapped, more: https://9to5mac.com/2026/12/02/daily-december-2-2026/
+- CARROT Weather Adds Almanac for Personal Weather History: https://www.macrumors.com/2026/12/02/carrot-weather-almanac/
+- Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed: https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/
+- After a year of tinkering, my factory is finally running smoothly: https://twitter.com/Steve_Yegge/status/2127977854944288923
+- Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html
+- mlx-community/Qwen3-Embedding-8B-bf16: https://huggingface.co/mlx-community/Qwen3-Embedding-8B-bf16
+- mlx-community/Qwen3-Embedding-4B-bf16: https://huggingface.co/mlx-community/Qwen3-Embedding-4B-bf16
+- Tracer-Cloud/opensre: https://github.com/Tracer-Cloud/opensre</description>
+      <content:encoded><![CDATA[<p>Google&#x27;s new voice model launches, Apple faces parts shortages for the iPhone Duo, and Claris brings AI coding agents to FileMaker Pro.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.theverge.com/tech/1048977/google-gemini-4-live-launch">Google launches Gemini 4 Live with proactive video and 3x speed boost</a> (The Verge)</li>
+<li><a href="https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/">Apple Stores facing replacement part shortages for iPhone Duo</a> (TechCrunch)</li>
+<li><a href="https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/">Claris Agentic Development Kit</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://ollama.com/library/flint-1.1">flint-1.1</a> (Local Models)</li>
+<li><a href="https://9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios/">Proton Mail adds encrypted search to iOS</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february/">HomeView backordered until February</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a> (Open Source Pick)</li>
+<li><a href="https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction">GameStop is auctioning off the ‘Game Informer Vault’</a> (The Verge)</li>
+<li><a href="https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs">The iPhone Duo might have more hinge issues</a> (The Verge)</li>
+<li><a href="https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/">Our 24 favorite Michael Caine performances</a> (Ars Technica)</li>
+<li><a href="https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/">Independent testing shows Army detonation didn’t spread lead through Iowa</a> (Ars Technica)</li>
+<li><a href="https://9to5mac.com/2026/12/02/daily-december-2-2026/">9to5Mac Daily: December 2, 2026 – Spotify Wrapped, more</a> (9to5Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/02/carrot-weather-almanac/">CARROT Weather Adds Almanac for Personal Weather History</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/">Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed</a> (TechCrunch)</li>
+<li><a href="https://twitter.com/Steve_Yegge/status/2127977854944288923">After a year of tinkering, my factory is finally running smoothly</a> (Hacker News)</li>
+<li><a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</a> (Hacker News)</li>
+<li><a href="https://huggingface.co/mlx-community/Qwen3-Embedding-8B-bf16">mlx-community/Qwen3-Embedding-8B-bf16</a> (Hugging Face MLX Community)</li>
+<li><a href="https://huggingface.co/mlx-community/Qwen3-Embedding-4B-bf16">mlx-community/Qwen3-Embedding-4B-bf16</a> (Hugging Face MLX Community)</li>
+<li><a href="https://github.com/Tracer-Cloud/opensre">Tracer-Cloud/opensre</a> (GitHub Trending (Daily))</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-03/silicon-dispatch-2026-12-03.m4a" length="18626855" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1136</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-02: Jensen Huang&#x27;s Capitol Hill Gauntlet &amp; The Claude Watch Revolution</title>
       <itunes:title>2026-12-02: Jensen Huang&#x27;s Capitol Hill Gauntlet &amp; The Claude Watch Revolution</itunes:title>
