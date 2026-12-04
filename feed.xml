@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 02:01:05 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:02:54 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,57 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-04: Silicon Dispatch: Jensen Huang&#x27;s Senate Grilling &amp; The M5 Studio Display Bug</title>
+      <itunes:title>2026-12-04: Silicon Dispatch: Jensen Huang&#x27;s Senate Grilling &amp; The M5 Studio Display Bug</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>Nvidia&#x27;s CEO faces congressional fire, while M5 Mac users report 120Hz display stutter and new AI models hit the local scene.</itunes:subtitle>
+      <itunes:summary>Nvidia&#x27;s CEO faces congressional fire, while M5 Mac users report 120Hz display stutter and new AI models hit the local scene.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Nvidia CEO Jensen Huang grilled by Senate Banking Committee: https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments
+- OpenAI faces UN human rights complaint over climate impact: https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate
+- Finalist 4.3: https://9to5mac.com/2026/12/03/finalist-a-paper-inspired-daily-planner-that-combines-tasks-calendar-habits-more/
+- Molmo3: https://ollama.com/library/molmo3
+- MedGemma2: https://ollama.com/library/medgemma2
+- M5 Mac Studio Display 120Hz Stutter: https://www.macrumors.com/2026/12/03/m5-mac-studio-display-xdr-issue/
+- macOS 27.3 Accessibility Permission Warning: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/
+- Claude-BugHunter: https://github.com/elementalsouls/Claude-BugHunter</itunes:summary>
+      <description>Nvidia&#x27;s CEO faces congressional fire, while M5 Mac users report 120Hz display stutter and new AI models hit the local scene.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Nvidia CEO Jensen Huang grilled by Senate Banking Committee: https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments
+- OpenAI faces UN human rights complaint over climate impact: https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate
+- Finalist 4.3: https://9to5mac.com/2026/12/03/finalist-a-paper-inspired-daily-planner-that-combines-tasks-calendar-habits-more/
+- Molmo3: https://ollama.com/library/molmo3
+- MedGemma2: https://ollama.com/library/medgemma2
+- M5 Mac Studio Display 120Hz Stutter: https://www.macrumors.com/2026/12/03/m5-mac-studio-display-xdr-issue/
+- macOS 27.3 Accessibility Permission Warning: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/
+- Claude-BugHunter: https://github.com/elementalsouls/Claude-BugHunter</description>
+      <content:encoded><![CDATA[<p>Nvidia&#x27;s CEO faces congressional fire, while M5 Mac users report 120Hz display stutter and new AI models hit the local scene.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments">Nvidia CEO Jensen Huang grilled by Senate Banking Committee</a> (The Verge)</li>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate">OpenAI faces UN human rights complaint over climate impact</a> (The Verge)</li>
+<li><a href="https://9to5mac.com/2026/12/03/finalist-a-paper-inspired-daily-planner-that-combines-tasks-calendar-habits-more/">Finalist 4.3</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://ollama.com/library/molmo3">Molmo3</a> (Local Models)</li>
+<li><a href="https://ollama.com/library/medgemma2">MedGemma2</a> (Local Models)</li>
+<li><a href="https://www.macrumors.com/2026/12/03/m5-mac-studio-display-xdr-issue/">M5 Mac Studio Display 120Hz Stutter</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/">macOS 27.3 Accessibility Permission Warning</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/elementalsouls/Claude-BugHunter">Claude-BugHunter</a> (Open Source Pick)</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-04/silicon-dispatch-2026-12-04.m4a" length="18853928" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1150</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-03: Gemini 4 Live, iPhone Duo Repair Woes, and Agentic Coding in FileMaker</title>
       <itunes:title>2026-12-03: Gemini 4 Live, iPhone Duo Repair Woes, and Agentic Coding in FileMaker</itunes:title>
