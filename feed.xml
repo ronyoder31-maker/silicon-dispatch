@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 02:02:54 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:01:18 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,93 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-05: TSMC&#x27;s Arizona Expansion, California&#x27;s Human-Agent Law, and the Qwen4-35B-A3B Wave</title>
+      <itunes:title>2026-12-05: TSMC&#x27;s Arizona Expansion, California&#x27;s Human-Agent Law, and the Qwen4-35B-A3B Wave</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>We break down the massive $100B TSMC investment, new California consumer rights, and the latest high-performance local AI models for your M5 Pro Mac.</itunes:subtitle>
+      <itunes:summary>We break down the massive $100B TSMC investment, new California consumer rights, and the latest high-performance local AI models for your M5 Pro Mac.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- TSMC breaks ground on fifth Arizona chipmaking plant: https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm
+- California to chatbot-weary customers: Starting in 2027, you can demand a human agent: https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/
+- Chrome DevTools for Agents: https://github.com/ChromeDevTools/chrome-devtools-mcp
+- Qwen4-35B-A3B: https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit
+- AppleCare+ for Mac Price Adjustments: https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/
+- AirPods 5 All-Time Low: https://www.macrumors.com/2026/12/04/airpods-5-drop-to-99/
+- Decepticon: https://github.com/BitterSecurity/Decepticon
+- Chamberlain is giving itself a permanent license to your data and may use it to train AI: https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
+- Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt: https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/
+- 9to5Mac Daily: December 4, 2026 – Apple’s agentic plans, more: https://9to5mac.com/2026/12/04/daily-december-4-2026/
+- 15 More iPhone Duo Apps Worth Trying: https://www.macrumors.com/2026/12/04/iphone-duo-app-list-part-3/
+- Apple Raises AppleCare+ Prices for Several Macs: https://www.macrumors.com/2026/12/04/applecare-price-increase-macs/
+- OpenAI’s annualized revenue reportedly hovers at $50B: https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
+- Yo is back to remind us of a time when the internet was fun: https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/
+- How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys
+- Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645
+- mlx-community/Qwen4-35B-A3B-affine8-mtp: https://huggingface.co/mlx-community/Qwen4-35B-A3B-affine8-mtp
+- mlx-community/Qwen4-35B-A3B-8bit: https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit
+- mattpocock/skills: https://github.com/mattpocock/skills
+- bitcoin/bitcoin: https://github.com/bitcoin/bitcoin</itunes:summary>
+      <description>We break down the massive $100B TSMC investment, new California consumer rights, and the latest high-performance local AI models for your M5 Pro Mac.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- TSMC breaks ground on fifth Arizona chipmaking plant: https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm
+- California to chatbot-weary customers: Starting in 2027, you can demand a human agent: https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/
+- Chrome DevTools for Agents: https://github.com/ChromeDevTools/chrome-devtools-mcp
+- Qwen4-35B-A3B: https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit
+- AppleCare+ for Mac Price Adjustments: https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/
+- AirPods 5 All-Time Low: https://www.macrumors.com/2026/12/04/airpods-5-drop-to-99/
+- Decepticon: https://github.com/BitterSecurity/Decepticon
+- Chamberlain is giving itself a permanent license to your data and may use it to train AI: https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
+- Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt: https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/
+- 9to5Mac Daily: December 4, 2026 – Apple’s agentic plans, more: https://9to5mac.com/2026/12/04/daily-december-4-2026/
+- 15 More iPhone Duo Apps Worth Trying: https://www.macrumors.com/2026/12/04/iphone-duo-app-list-part-3/
+- Apple Raises AppleCare+ Prices for Several Macs: https://www.macrumors.com/2026/12/04/applecare-price-increase-macs/
+- OpenAI’s annualized revenue reportedly hovers at $50B: https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
+- Yo is back to remind us of a time when the internet was fun: https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/
+- How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys
+- Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645
+- mlx-community/Qwen4-35B-A3B-affine8-mtp: https://huggingface.co/mlx-community/Qwen4-35B-A3B-affine8-mtp
+- mlx-community/Qwen4-35B-A3B-8bit: https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit
+- mattpocock/skills: https://github.com/mattpocock/skills
+- bitcoin/bitcoin: https://github.com/bitcoin/bitcoin</description>
+      <content:encoded><![CDATA[<p>We break down the massive $100B TSMC investment, new California consumer rights, and the latest high-performance local AI models for your M5 Pro Mac.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm">TSMC breaks ground on fifth Arizona chipmaking plant</a> (The Verge)</li>
+<li><a href="https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/">California to chatbot-weary customers: Starting in 2027, you can demand a human agent</a> (Ars Technica)</li>
+<li><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">Chrome DevTools for Agents</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit">Qwen4-35B-A3B</a> (Local Models)</li>
+<li><a href="https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/">AppleCare+ for Mac Price Adjustments</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/04/airpods-5-drop-to-99/">AirPods 5 All-Time Low</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/BitterSecurity/Decepticon">Decepticon</a> (Open Source Pick)</li>
+<li><a href="https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license">Chamberlain is giving itself a permanent license to your data and may use it to train AI</a> (The Verge)</li>
+<li><a href="https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/">Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt</a> (Ars Technica)</li>
+<li><a href="https://9to5mac.com/2026/12/04/daily-december-4-2026/">9to5Mac Daily: December 4, 2026 – Apple’s agentic plans, more</a> (9to5Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/04/iphone-duo-app-list-part-3/">15 More iPhone Duo Apps Worth Trying</a> (MacRumors)</li>
+<li><a href="https://www.macrumors.com/2026/12/04/applecare-price-increase-macs/">Apple Raises AppleCare+ Prices for Several Macs</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/">OpenAI’s annualized revenue reportedly hovers at $50B</a> (TechCrunch)</li>
+<li><a href="https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/">Yo is back to remind us of a time when the internet was fun</a> (TechCrunch)</li>
+<li><a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys">How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519</a> (Hacker News)</li>
+<li><a href="https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645">Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls</a> (Hacker News)</li>
+<li><a href="https://huggingface.co/mlx-community/Qwen4-35B-A3B-affine8-mtp">mlx-community/Qwen4-35B-A3B-affine8-mtp</a> (Hugging Face MLX Community)</li>
+<li><a href="https://huggingface.co/mlx-community/Qwen4-35B-A3B-8bit">mlx-community/Qwen4-35B-A3B-8bit</a> (Hugging Face MLX Community)</li>
+<li><a href="https://github.com/mattpocock/skills">mattpocock/skills</a> (GitHub Trending (Daily))</li>
+<li><a href="https://github.com/bitcoin/bitcoin">bitcoin/bitcoin</a> (GitHub Trending (Daily))</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-05/silicon-dispatch-2026-12-05.m4a" length="18905383" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1153</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-04: Silicon Dispatch: Jensen Huang&#x27;s Senate Grilling &amp; The M5 Studio Display Bug</title>
       <itunes:title>2026-12-04: Silicon Dispatch: Jensen Huang&#x27;s Senate Grilling &amp; The M5 Studio Display Bug</itunes:title>
