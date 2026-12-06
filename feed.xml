@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 02:01:18 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:01:50 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,87 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-06: Cryptography Concerns, Nvidia&#x27;s &#x27;No Recall&#x27; Testimony, and M6 MacBook Pro Deals</title>
+      <itunes:title>2026-12-06: Cryptography Concerns, Nvidia&#x27;s &#x27;No Recall&#x27; Testimony, and M6 MacBook Pro Deals</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>OpenAI and Anthropic flag internet security vulnerabilities while Apple hardware deals continue to dominate the post-Black Friday market.</itunes:subtitle>
+      <itunes:summary>OpenAI and Anthropic flag internet security vulnerabilities while Apple hardware deals continue to dominate the post-Black Friday market.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- OpenAI and Anthropic identify internet cryptography weaknesses: https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
+- Nvidia CEO Jensen Huang&#x27;s closed-door testimony: https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/
+- Infisical: https://github.com/Infisical/infisical
+- Qwen4-35B-A3B: https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit-text
+- M6 MacBook Pro hits new record low: https://www.macrumors.com/2026/12/05/m6-macbook-pro-new-record-low/
+- Apple Wallet Digital IDs expanding to Connecticut: https://www.macrumors.com/2026/12/05/apple-wallet-ids-coming-to-these-states/
+- omlx: https://github.com/jundot/omlx
+- Brooklyn art space faces backlash after hosting Palantir holiday party: https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party
+- Yo, one of the most pointless apps ever, is back: https://www.theverge.com/tech/1050940/yo-social-app-back
+- US official: China tested a new kind of space weapon nobody else has: https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/
+- How TikTok turns teenage insecurity into an algorithmic rabbit hole: https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/
+- Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone: https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/
+- HomeView is great, but its widgets have room for improvement: https://9to5mac.com/2026/12/05/homeview-modular-face-widget-suggestions/
+- Apple&#x27;s (RED) AirPods Max 2 Drop $100 as MacBook and iPhone Black Friday Deals Stick Around: https://www.macrumors.com/2026/12/05/best-apple-deals-of-the-week-12-5-26/
+- OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’: https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
+- YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts: https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
+- mlx-community/Qwen4-35B-A3B-oQ8e-mtp: https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ8e-mtp
+- mlx-community/Qwen4-35B-A3B-oQ5e-mtp: https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ5e-mtp</itunes:summary>
+      <description>OpenAI and Anthropic flag internet security vulnerabilities while Apple hardware deals continue to dominate the post-Black Friday market.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- OpenAI and Anthropic identify internet cryptography weaknesses: https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
+- Nvidia CEO Jensen Huang&#x27;s closed-door testimony: https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/
+- Infisical: https://github.com/Infisical/infisical
+- Qwen4-35B-A3B: https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit-text
+- M6 MacBook Pro hits new record low: https://www.macrumors.com/2026/12/05/m6-macbook-pro-new-record-low/
+- Apple Wallet Digital IDs expanding to Connecticut: https://www.macrumors.com/2026/12/05/apple-wallet-ids-coming-to-these-states/
+- omlx: https://github.com/jundot/omlx
+- Brooklyn art space faces backlash after hosting Palantir holiday party: https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party
+- Yo, one of the most pointless apps ever, is back: https://www.theverge.com/tech/1050940/yo-social-app-back
+- US official: China tested a new kind of space weapon nobody else has: https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/
+- How TikTok turns teenage insecurity into an algorithmic rabbit hole: https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/
+- Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone: https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/
+- HomeView is great, but its widgets have room for improvement: https://9to5mac.com/2026/12/05/homeview-modular-face-widget-suggestions/
+- Apple&#x27;s (RED) AirPods Max 2 Drop $100 as MacBook and iPhone Black Friday Deals Stick Around: https://www.macrumors.com/2026/12/05/best-apple-deals-of-the-week-12-5-26/
+- OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’: https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
+- YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts: https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
+- mlx-community/Qwen4-35B-A3B-oQ8e-mtp: https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ8e-mtp
+- mlx-community/Qwen4-35B-A3B-oQ5e-mtp: https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ5e-mtp</description>
+      <content:encoded><![CDATA[<p>OpenAI and Anthropic flag internet security vulnerabilities while Apple hardware deals continue to dominate the post-Black Friday market.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography">OpenAI and Anthropic identify internet cryptography weaknesses</a> (The Verge)</li>
+<li><a href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/">Nvidia CEO Jensen Huang&#x27;s closed-door testimony</a> (TechCrunch)</li>
+<li><a href="https://github.com/Infisical/infisical">Infisical</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit-text">Qwen4-35B-A3B</a> (Local Models)</li>
+<li><a href="https://www.macrumors.com/2026/12/05/m6-macbook-pro-new-record-low/">M6 MacBook Pro hits new record low</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/05/apple-wallet-ids-coming-to-these-states/">Apple Wallet Digital IDs expanding to Connecticut</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/jundot/omlx">omlx</a> (Open Source Pick)</li>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party">Brooklyn art space faces backlash after hosting Palantir holiday party</a> (The Verge)</li>
+<li><a href="https://www.theverge.com/tech/1050940/yo-social-app-back">Yo, one of the most pointless apps ever, is back</a> (The Verge)</li>
+<li><a href="https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/">US official: China tested a new kind of space weapon nobody else has</a> (Ars Technica)</li>
+<li><a href="https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/">How TikTok turns teenage insecurity into an algorithmic rabbit hole</a> (Ars Technica)</li>
+<li><a href="https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/">Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone</a> (9to5Mac)</li>
+<li><a href="https://9to5mac.com/2026/12/05/homeview-modular-face-widget-suggestions/">HomeView is great, but its widgets have room for improvement</a> (9to5Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/05/best-apple-deals-of-the-week-12-5-26/">Apple&#x27;s (RED) AirPods Max 2 Drop $100 as MacBook and iPhone Black Friday Deals Stick Around</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</a> (TechCrunch)</li>
+<li><a href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/">YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</a> (TechCrunch)</li>
+<li><a href="https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ8e-mtp">mlx-community/Qwen4-35B-A3B-oQ8e-mtp</a> (Hugging Face MLX Community)</li>
+<li><a href="https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ5e-mtp">mlx-community/Qwen4-35B-A3B-oQ5e-mtp</a> (Hugging Face MLX Community)</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-06/silicon-dispatch-2026-12-06.m4a" length="18463227" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1124</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-05: TSMC&#x27;s Arizona Expansion, California&#x27;s Human-Agent Law, and the Qwen4-35B-A3B Wave</title>
       <itunes:title>2026-12-05: TSMC&#x27;s Arizona Expansion, California&#x27;s Human-Agent Law, and the Qwen4-35B-A3B Wave</itunes:title>
