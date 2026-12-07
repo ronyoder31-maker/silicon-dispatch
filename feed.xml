@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 02:01:50 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:01:37 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,81 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-07: Apple&#x27;s AI Agent Store &amp; The End of &#x27;Anything&#x27;</title>
+      <itunes:title>2026-12-07: Apple&#x27;s AI Agent Store &amp; The End of &#x27;Anything&#x27;</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>We explore Apple&#x27;s potential AI agent marketplace, the shutdown of the &#x27;Anything&#x27; app builder, and the latest hardware deals for your M5 Pro Mac mini setup.</itunes:subtitle>
+      <itunes:summary>We explore Apple&#x27;s potential AI agent marketplace, the shutdown of the &#x27;Anything&#x27; app builder, and the latest hardware deals for your M5 Pro Mac mini setup.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Apple could build an App Store for AI agents: https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
+- Anything shuts down its AI app builder: https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
+- Strata: https://github.com/Niko1221/Strata
+- Inkling-2-Mini: https://ollama.com/library/inkling-2-mini
+- Apple developing mycelium-based material to replace TechWoven: https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/
+- Holiday Hardware Deals: https://www.macrumors.com/2026/12/06/airpods-pro-3-back-in-stock/
+- unsloth: https://github.com/unslothai/unsloth
+- The uncredited father of the CD has died: https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died
+- Prime Video drops Vought Rising trailer at CCXP Brazil: https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/
+- Steam&#x27;s canceled Next Fest leaves indie developers scrambling to survive: https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/
+- Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?: https://9to5mac.com/2026/12/06/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season/
+- Apple Working on New Material Following &#x27;FineWoven&#x27; and &#x27;TechWoven&#x27;: https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement/
+- SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing: https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/
+- mlx-community/nemotron-3.5-asr-ptbr-8bit: https://huggingface.co/mlx-community/nemotron-3.5-asr-ptbr-8bit
+- mlx-community/Swift-Inkling-2-Mini-oQ5e: https://huggingface.co/mlx-community/Swift-Inkling-2-Mini-oQ5e
+- andrewyng/openworker: https://github.com/andrewyng/openworker</itunes:summary>
+      <description>We explore Apple&#x27;s potential AI agent marketplace, the shutdown of the &#x27;Anything&#x27; app builder, and the latest hardware deals for your M5 Pro Mac mini setup.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Apple could build an App Store for AI agents: https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
+- Anything shuts down its AI app builder: https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
+- Strata: https://github.com/Niko1221/Strata
+- Inkling-2-Mini: https://ollama.com/library/inkling-2-mini
+- Apple developing mycelium-based material to replace TechWoven: https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/
+- Holiday Hardware Deals: https://www.macrumors.com/2026/12/06/airpods-pro-3-back-in-stock/
+- unsloth: https://github.com/unslothai/unsloth
+- The uncredited father of the CD has died: https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died
+- Prime Video drops Vought Rising trailer at CCXP Brazil: https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/
+- Steam&#x27;s canceled Next Fest leaves indie developers scrambling to survive: https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/
+- Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?: https://9to5mac.com/2026/12/06/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season/
+- Apple Working on New Material Following &#x27;FineWoven&#x27; and &#x27;TechWoven&#x27;: https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement/
+- SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing: https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/
+- mlx-community/nemotron-3.5-asr-ptbr-8bit: https://huggingface.co/mlx-community/nemotron-3.5-asr-ptbr-8bit
+- mlx-community/Swift-Inkling-2-Mini-oQ5e: https://huggingface.co/mlx-community/Swift-Inkling-2-Mini-oQ5e
+- andrewyng/openworker: https://github.com/andrewyng/openworker</description>
+      <content:encoded><![CDATA[<p>We explore Apple&#x27;s potential AI agent marketplace, the shutdown of the &#x27;Anything&#x27; app builder, and the latest hardware deals for your M5 Pro Mac mini setup.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store">Apple could build an App Store for AI agents</a> (The Verge)</li>
+<li><a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">Anything shuts down its AI app builder</a> (TechCrunch)</li>
+<li><a href="https://github.com/Niko1221/Strata">Strata</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://ollama.com/library/inkling-2-mini">Inkling-2-Mini</a> (Local Models)</li>
+<li><a href="https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/">Apple developing mycelium-based material to replace TechWoven</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/06/airpods-pro-3-back-in-stock/">Holiday Hardware Deals</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/unslothai/unsloth">unsloth</a> (Open Source Pick)</li>
+<li><a href="https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died">The uncredited father of the CD has died</a> (The Verge)</li>
+<li><a href="https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/">Prime Video drops Vought Rising trailer at CCXP Brazil</a> (Ars Technica)</li>
+<li><a href="https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/">Steam&#x27;s canceled Next Fest leaves indie developers scrambling to survive</a> (Ars Technica)</li>
+<li><a href="https://9to5mac.com/2026/12/06/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season/">Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?</a> (9to5Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement/">Apple Working on New Material Following &#x27;FineWoven&#x27; and &#x27;TechWoven&#x27;</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/">SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing</a> (TechCrunch)</li>
+<li><a href="https://huggingface.co/mlx-community/nemotron-3.5-asr-ptbr-8bit">mlx-community/nemotron-3.5-asr-ptbr-8bit</a> (Hugging Face MLX Community)</li>
+<li><a href="https://huggingface.co/mlx-community/Swift-Inkling-2-Mini-oQ5e">mlx-community/Swift-Inkling-2-Mini-oQ5e</a> (Hugging Face MLX Community)</li>
+<li><a href="https://github.com/andrewyng/openworker">andrewyng/openworker</a> (GitHub Trending (Daily))</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-07/silicon-dispatch-2026-12-07.m4a" length="18903435" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1152</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-06: Cryptography Concerns, Nvidia&#x27;s &#x27;No Recall&#x27; Testimony, and M6 MacBook Pro Deals</title>
       <itunes:title>2026-12-06: Cryptography Concerns, Nvidia&#x27;s &#x27;No Recall&#x27; Testimony, and M6 MacBook Pro Deals</itunes:title>
