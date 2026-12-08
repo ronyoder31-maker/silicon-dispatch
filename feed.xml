@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 02:01:37 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:00:56 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,60 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-08: Silicon Dispatch: macOS 27.3 RC, AI Agent Delivery, and the 3D-Printed Lego Revolution</title>
+      <itunes:title>2026-12-08: Silicon Dispatch: macOS 27.3 RC, AI Agent Delivery, and the 3D-Printed Lego Revolution</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>We break down the final macOS 27.3 release candidate, the new DoorDash AI-agent partnership, and the latest in 3D-printed hardware.</itunes:subtitle>
+      <itunes:summary>We break down the final macOS 27.3 release candidate, the new DoorDash AI-agent partnership, and the latest in 3D-printed hardware.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- macOS 27.3 Release Candidate Now Available: https://www.macrumors.com/2026/12/07/macos-golden-gate-27-3-rc/
+- Instinct and DoorDash Team Up for Agent-Led Deliveries: https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/
+- Lego Begins Shipping 3D-Printed Parts: https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox
+- Magnitude: https://github.com/magnitudedev/magnitude
+- Raycast (Browser Extension Update): https://9to5mac.com/2026/12/07/raycast-can-now-automate-tasks-across-websites-and-your-mac/
+- Qwen4-35B-A3B (Uncensored): https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+- Apple Investigating Eye Strain Complaints on PROLED XDR Displays: https://9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints/
+- New Hampshire DOJ Reviews Apple Watch AI Recording Features: https://9to5mac.com/2026/12/07/new-hampshire-reviews-apple-watch-ai-features-over-recording-consent-concerns/
+- icm-architect: https://github.com/RinDig/icm-architect</itunes:summary>
+      <description>We break down the final macOS 27.3 release candidate, the new DoorDash AI-agent partnership, and the latest in 3D-printed hardware.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- macOS 27.3 Release Candidate Now Available: https://www.macrumors.com/2026/12/07/macos-golden-gate-27-3-rc/
+- Instinct and DoorDash Team Up for Agent-Led Deliveries: https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/
+- Lego Begins Shipping 3D-Printed Parts: https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox
+- Magnitude: https://github.com/magnitudedev/magnitude
+- Raycast (Browser Extension Update): https://9to5mac.com/2026/12/07/raycast-can-now-automate-tasks-across-websites-and-your-mac/
+- Qwen4-35B-A3B (Uncensored): https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+- Apple Investigating Eye Strain Complaints on PROLED XDR Displays: https://9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints/
+- New Hampshire DOJ Reviews Apple Watch AI Recording Features: https://9to5mac.com/2026/12/07/new-hampshire-reviews-apple-watch-ai-features-over-recording-consent-concerns/
+- icm-architect: https://github.com/RinDig/icm-architect</description>
+      <content:encoded><![CDATA[<p>We break down the final macOS 27.3 release candidate, the new DoorDash AI-agent partnership, and the latest in 3D-printed hardware.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.macrumors.com/2026/12/07/macos-golden-gate-27-3-rc/">macOS 27.3 Release Candidate Now Available</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/">Instinct and DoorDash Team Up for Agent-Led Deliveries</a> (TechCrunch)</li>
+<li><a href="https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox">Lego Begins Shipping 3D-Printed Parts</a> (The Verge)</li>
+<li><a href="https://github.com/magnitudedev/magnitude">Magnitude</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://9to5mac.com/2026/12/07/raycast-can-now-automate-tasks-across-websites-and-your-mac/">Raycast (Browser Extension Update)</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF">Qwen4-35B-A3B (Uncensored)</a> (Local Models)</li>
+<li><a href="https://9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints/">Apple Investigating Eye Strain Complaints on PROLED XDR Displays</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://9to5mac.com/2026/12/07/new-hampshire-reviews-apple-watch-ai-features-over-recording-consent-concerns/">New Hampshire DOJ Reviews Apple Watch AI Recording Features</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/RinDig/icm-architect">icm-architect</a> (Open Source Pick)</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-08/silicon-dispatch-2026-12-08.m4a" length="18532673" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1129</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-07: Apple&#x27;s AI Agent Store &amp; The End of &#x27;Anything&#x27;</title>
       <itunes:title>2026-12-07: Apple&#x27;s AI Agent Store &amp; The End of &#x27;Anything&#x27;</itunes:title>
