@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 02:01:55 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:02:40 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,96 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-11: HomeView AI Upgrades, Discord&#x27;s Rust Overhaul, and the M5 Pro Power User&#x27;s AI Toolkit</title>
+      <itunes:title>2026-12-11: HomeView AI Upgrades, Discord&#x27;s Rust Overhaul, and the M5 Pro Power User&#x27;s AI Toolkit</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>Today we explore the new HomeView 27.3 AI capabilities, Discord&#x27;s performance-focused rewrite, and how to leverage your M5 Pro Mac mini for local agentic workflows.</itunes:subtitle>
+      <itunes:summary>Today we explore the new HomeView 27.3 AI capabilities, Discord&#x27;s performance-focused rewrite, and how to leverage your M5 Pro Mac mini for local agentic workflows.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- HomeView 27.3 brings third-party AI assistants to Apple&#x27;s smart display: https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
+- Discord launches &#x27;Project Phoenix&#x27; with Rust-based performance overhaul: https://www.macrumors.com/2026/12/10/discord-rebuilt-app/
+- Bitrig Remote: https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini/
+- Qwen4-35B-A3B: https://huggingface.co/Qwen/Qwen4-35B-A3B
+- Ideogram-4.6-dev: https://huggingface.co/mlx-community/Ideogram-4.6-dev-8bit
+- Safari Technology Preview 258 released: https://www.macrumors.com/2026/12/10/apple-releases-safari-technology-preview-258/
+- zed-industries/gpui: https://github.com/zed-industries/gpui
+- The Game Awards 2026: All the biggest news and trailers: https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements
+- The Odyssey 4K Blu-ray is supposed to look that way: https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice
+- NIH director says &quot;Havana syndrome&quot; research was manipulated, unethical: https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/
+- Critical Windows vulnerability is under mass exploitation by a hacker free-for-all: https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/
+- You’ll soon be vibe coding too, whether you know it or not: https://9to5mac.com/2026/12/10/youll-soon-be-vibe-coding-too-whether-you-know-it-or-not/
+- HomeView 27.3 adds fresh evidence of a major security feature: https://9to5mac.com/2026/12/10/homeview-27-3-adds-fresh-evidence-of-a-major-security-feature/
+- Apple Commissions Miniature Winter Village Inspired by Apple TV Shows: https://www.macrumors.com/2026/12/10/apple-miniature-winter-village/
+- It shouldn’t be this easy to launch an online smear campaign: https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/
+- StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4: https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/
+- Breaking HDCP 2.x – Part 1: Keys in the Firmware: https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html
+- Foreign Hackers Reportedly Breached U.S. Cyber Command: https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/
+- mlx-community/KAT-Coder-V2.5-Dev-MLX-mxfp4: https://huggingface.co/mlx-community/KAT-Coder-V2.5-Dev-MLX-mxfp4
+- langbot-app/LangBot: https://github.com/langbot-app/LangBot
+- forcedotcom/sf-skills: https://github.com/forcedotcom/sf-skills</itunes:summary>
+      <description>Today we explore the new HomeView 27.3 AI capabilities, Discord&#x27;s performance-focused rewrite, and how to leverage your M5 Pro Mac mini for local agentic workflows.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- HomeView 27.3 brings third-party AI assistants to Apple&#x27;s smart display: https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
+- Discord launches &#x27;Project Phoenix&#x27; with Rust-based performance overhaul: https://www.macrumors.com/2026/12/10/discord-rebuilt-app/
+- Bitrig Remote: https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini/
+- Qwen4-35B-A3B: https://huggingface.co/Qwen/Qwen4-35B-A3B
+- Ideogram-4.6-dev: https://huggingface.co/mlx-community/Ideogram-4.6-dev-8bit
+- Safari Technology Preview 258 released: https://www.macrumors.com/2026/12/10/apple-releases-safari-technology-preview-258/
+- zed-industries/gpui: https://github.com/zed-industries/gpui
+- The Game Awards 2026: All the biggest news and trailers: https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements
+- The Odyssey 4K Blu-ray is supposed to look that way: https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice
+- NIH director says &quot;Havana syndrome&quot; research was manipulated, unethical: https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/
+- Critical Windows vulnerability is under mass exploitation by a hacker free-for-all: https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/
+- You’ll soon be vibe coding too, whether you know it or not: https://9to5mac.com/2026/12/10/youll-soon-be-vibe-coding-too-whether-you-know-it-or-not/
+- HomeView 27.3 adds fresh evidence of a major security feature: https://9to5mac.com/2026/12/10/homeview-27-3-adds-fresh-evidence-of-a-major-security-feature/
+- Apple Commissions Miniature Winter Village Inspired by Apple TV Shows: https://www.macrumors.com/2026/12/10/apple-miniature-winter-village/
+- It shouldn’t be this easy to launch an online smear campaign: https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/
+- StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4: https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/
+- Breaking HDCP 2.x – Part 1: Keys in the Firmware: https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html
+- Foreign Hackers Reportedly Breached U.S. Cyber Command: https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/
+- mlx-community/KAT-Coder-V2.5-Dev-MLX-mxfp4: https://huggingface.co/mlx-community/KAT-Coder-V2.5-Dev-MLX-mxfp4
+- langbot-app/LangBot: https://github.com/langbot-app/LangBot
+- forcedotcom/sf-skills: https://github.com/forcedotcom/sf-skills</description>
+      <content:encoded><![CDATA[<p>Today we explore the new HomeView 27.3 AI capabilities, Discord&#x27;s performance-focused rewrite, and how to leverage your M5 Pro Mac mini for local agentic workflows.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants">HomeView 27.3 brings third-party AI assistants to Apple&#x27;s smart display</a> (The Verge)</li>
+<li><a href="https://www.macrumors.com/2026/12/10/discord-rebuilt-app/">Discord launches &#x27;Project Phoenix&#x27; with Rust-based performance overhaul</a> (MacRumors)</li>
+<li><a href="https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini/">Bitrig Remote</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B</a> (Local Models)</li>
+<li><a href="https://huggingface.co/mlx-community/Ideogram-4.6-dev-8bit">Ideogram-4.6-dev</a> (Local Models)</li>
+<li><a href="https://www.macrumors.com/2026/12/10/apple-releases-safari-technology-preview-258/">Safari Technology Preview 258 released</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/zed-industries/gpui">zed-industries/gpui</a> (Open Source Pick)</li>
+<li><a href="https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements">The Game Awards 2026: All the biggest news and trailers</a> (The Verge)</li>
+<li><a href="https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice">The Odyssey 4K Blu-ray is supposed to look that way</a> (The Verge)</li>
+<li><a href="https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/">NIH director says &quot;Havana syndrome&quot; research was manipulated, unethical</a> (Ars Technica)</li>
+<li><a href="https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/">Critical Windows vulnerability is under mass exploitation by a hacker free-for-all</a> (Ars Technica)</li>
+<li><a href="https://9to5mac.com/2026/12/10/youll-soon-be-vibe-coding-too-whether-you-know-it-or-not/">You’ll soon be vibe coding too, whether you know it or not</a> (9to5Mac)</li>
+<li><a href="https://9to5mac.com/2026/12/10/homeview-27-3-adds-fresh-evidence-of-a-major-security-feature/">HomeView 27.3 adds fresh evidence of a major security feature</a> (9to5Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/10/apple-miniature-winter-village/">Apple Commissions Miniature Winter Village Inspired by Apple TV Shows</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/">It shouldn’t be this easy to launch an online smear campaign</a> (TechCrunch)</li>
+<li><a href="https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/">StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4</a> (TechCrunch)</li>
+<li><a href="https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html">Breaking HDCP 2.x – Part 1: Keys in the Firmware</a> (Hacker News)</li>
+<li><a href="https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/">Foreign Hackers Reportedly Breached U.S. Cyber Command</a> (Hacker News)</li>
+<li><a href="https://huggingface.co/mlx-community/KAT-Coder-V2.5-Dev-MLX-mxfp4">mlx-community/KAT-Coder-V2.5-Dev-MLX-mxfp4</a> (Hugging Face MLX Community)</li>
+<li><a href="https://github.com/langbot-app/LangBot">langbot-app/LangBot</a> (GitHub Trending (Daily))</li>
+<li><a href="https://github.com/forcedotcom/sf-skills">forcedotcom/sf-skills</a> (GitHub Trending (Daily))</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-11/silicon-dispatch-2026-12-11.m4a" length="18635264" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1137</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-10: Nvidia&#x27;s $1 CEO Salary, Apple&#x27;s French R&amp;D Secrets, and the Rise of Agentic Coding</title>
       <itunes:title>2026-12-10: Nvidia&#x27;s $1 CEO Salary, Apple&#x27;s French R&amp;D Secrets, and the Rise of Agentic Coding</itunes:title>
