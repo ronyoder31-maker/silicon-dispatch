@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 02:02:03 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:56:49 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,57 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-13: Silicon Dispatch: AI Revenue Slump, Math Breakthroughs, and Local LLM Power</title>
+      <itunes:title>2026-12-13: Silicon Dispatch: AI Revenue Slump, Math Breakthroughs, and Local LLM Power</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>We break down OpenAI&#x27;s revenue slowdown, the latest math proofs verified by AI, and the best new local models for your M5 Pro Mac mini.</itunes:subtitle>
+      <itunes:summary>We break down OpenAI&#x27;s revenue slowdown, the latest math proofs verified by AI, and the best new local models for your M5 Pro Mac mini.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- OpenAI reportedly sees major revenue slowdown: https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+- OpenAI&#x27;s proof of the Extended Riemann Hypothesis passes lean checks: https://math.mit.edu/~drew/erh/
+- Weave-OS Router: https://github.com/weave-os/router
+- Flint-1.1: https://ollama.com/library/flint-1.1
+- ACE-Music-V1-Flash: https://huggingface.co/mlx-community/ACE-Music-V1-Flash-4bit
+- Why Apple TV gaming isn&#x27;t more prominent: https://9to5mac.com/2026/12/12/heres-what-holds-back-gaming-on-apple-tv/
+- PayPal Pay Later comes to Apple Pay: https://9to5mac.com/2026/12/12/paypal-pay-later-apple-pay/
+- CopilotKit/OpenBot: https://github.com/CopilotKit/OpenBot</itunes:summary>
+      <description>We break down OpenAI&#x27;s revenue slowdown, the latest math proofs verified by AI, and the best new local models for your M5 Pro Mac mini.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- OpenAI reportedly sees major revenue slowdown: https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+- OpenAI&#x27;s proof of the Extended Riemann Hypothesis passes lean checks: https://math.mit.edu/~drew/erh/
+- Weave-OS Router: https://github.com/weave-os/router
+- Flint-1.1: https://ollama.com/library/flint-1.1
+- ACE-Music-V1-Flash: https://huggingface.co/mlx-community/ACE-Music-V1-Flash-4bit
+- Why Apple TV gaming isn&#x27;t more prominent: https://9to5mac.com/2026/12/12/heres-what-holds-back-gaming-on-apple-tv/
+- PayPal Pay Later comes to Apple Pay: https://9to5mac.com/2026/12/12/paypal-pay-later-apple-pay/
+- CopilotKit/OpenBot: https://github.com/CopilotKit/OpenBot</description>
+      <content:encoded><![CDATA[<p>We break down OpenAI&#x27;s revenue slowdown, the latest math proofs verified by AI, and the best new local models for your M5 Pro Mac mini.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/">OpenAI reportedly sees major revenue slowdown</a> (TechCrunch)</li>
+<li><a href="https://math.mit.edu/~drew/erh/">OpenAI&#x27;s proof of the Extended Riemann Hypothesis passes lean checks</a> (Hacker News)</li>
+<li><a href="https://github.com/weave-os/router">Weave-OS Router</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://ollama.com/library/flint-1.1">Flint-1.1</a> (Local Models)</li>
+<li><a href="https://huggingface.co/mlx-community/ACE-Music-V1-Flash-4bit">ACE-Music-V1-Flash</a> (Local Models)</li>
+<li><a href="https://9to5mac.com/2026/12/12/heres-what-holds-back-gaming-on-apple-tv/">Why Apple TV gaming isn&#x27;t more prominent</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://9to5mac.com/2026/12/12/paypal-pay-later-apple-pay/">PayPal Pay Later comes to Apple Pay</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/CopilotKit/OpenBot">CopilotKit/OpenBot</a> (Open Source Pick)</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-13/silicon-dispatch-2026-12-13.m4a" length="16529879" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>967</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-12: OpenAI&#x27;s GPT-6.3 Astra, Discord&#x27;s Rust Pivot, and the M5 Pro Power User&#x27;s Guide</title>
       <itunes:title>2026-12-12: OpenAI&#x27;s GPT-6.3 Astra, Discord&#x27;s Rust Pivot, and the M5 Pro Power User&#x27;s Guide</itunes:title>
