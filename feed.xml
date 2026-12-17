@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 02:00:25 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:00:52 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,96 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-17: Vision Pro Supply Crunch, AI School Settlement, and Adobe&#x27;s Generative AI Toggle</title>
+      <itunes:title>2026-12-17: Vision Pro Supply Crunch, AI School Settlement, and Adobe&#x27;s Generative AI Toggle</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>Today we cover the dwindling availability of the Vision Pro, Google&#x27;s $1 billion settlement regarding AI in schools, and new user-control features in Adobe Creative Cloud.</itunes:subtitle>
+      <itunes:summary>Today we cover the dwindling availability of the Vision Pro, Google&#x27;s $1 billion settlement regarding AI in schools, and new user-control features in Adobe Creative Cloud.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Apple Vision Pro availability has reportedly dried up at most of Apple’s stores: https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply
+- Google to pay $1B FTC settlement and let kids opt out of AI in schools: https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/
+- Adobe Photoshop/Lightroom Generative AI Toggle: https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/
+- Nemotron-3.5-Decision: https://ollama.com/library/nemotron-3.5-decision
+- iPadOS 27.3 released with new Camera app features: https://9to5mac.com/2026/12/16/ipados-27-3-gives-you-a-new-reason-to-open-the-camera-app/
+- Apple releases firmware 3B326 for Beats Solo Buds: https://www.macrumors.com/2026/12/16/beats-solo-buds-firmware-3b326/
+- Zaneris/passenger: https://github.com/Zaneris/passenger
+- This compact 45W power bank with two built-in cables is down to $30: https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale
+- LG TV firmware suggests performance tuned for reviews site, not real-life content: https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/
+- Russia lured foreigners to fight in Ukraine using Silicon Valley&#x27;s AI tools: https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/
+- Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more: https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/
+- 9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more: https://9to5mac.com/2026/12/16/daily-december-16-2026/
+- Four States Sue OpenAI, Anthropic and More Over &#x27;Catastrophic&#x27; AI Risks: https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/
+- Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive: https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/
+- Fintech VC Ribbit Capital eyes $1.5B across three new funds: https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/
+- Canada&#x27;s Bill C-22 has received royal assent: https://www.parl.ca/legisinfo/en/bill/45-1/c-22
+- CU scientists discover first new land mammal from the US in 8 decades: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades
+- mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ5e-mtp: https://huggingface.co/mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ5e-mtp
+- mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ6e-mtp: https://huggingface.co/mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ6e-mtp
+- openai/plugins: https://github.com/openai/plugins
+- danieldaeschle/rusty-teams: https://github.com/danieldaeschle/rusty-teams</itunes:summary>
+      <description>Today we cover the dwindling availability of the Vision Pro, Google&#x27;s $1 billion settlement regarding AI in schools, and new user-control features in Adobe Creative Cloud.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Apple Vision Pro availability has reportedly dried up at most of Apple’s stores: https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply
+- Google to pay $1B FTC settlement and let kids opt out of AI in schools: https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/
+- Adobe Photoshop/Lightroom Generative AI Toggle: https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/
+- Nemotron-3.5-Decision: https://ollama.com/library/nemotron-3.5-decision
+- iPadOS 27.3 released with new Camera app features: https://9to5mac.com/2026/12/16/ipados-27-3-gives-you-a-new-reason-to-open-the-camera-app/
+- Apple releases firmware 3B326 for Beats Solo Buds: https://www.macrumors.com/2026/12/16/beats-solo-buds-firmware-3b326/
+- Zaneris/passenger: https://github.com/Zaneris/passenger
+- This compact 45W power bank with two built-in cables is down to $30: https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale
+- LG TV firmware suggests performance tuned for reviews site, not real-life content: https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/
+- Russia lured foreigners to fight in Ukraine using Silicon Valley&#x27;s AI tools: https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/
+- Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more: https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/
+- 9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more: https://9to5mac.com/2026/12/16/daily-december-16-2026/
+- Four States Sue OpenAI, Anthropic and More Over &#x27;Catastrophic&#x27; AI Risks: https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/
+- Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive: https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/
+- Fintech VC Ribbit Capital eyes $1.5B across three new funds: https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/
+- Canada&#x27;s Bill C-22 has received royal assent: https://www.parl.ca/legisinfo/en/bill/45-1/c-22
+- CU scientists discover first new land mammal from the US in 8 decades: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades
+- mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ5e-mtp: https://huggingface.co/mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ5e-mtp
+- mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ6e-mtp: https://huggingface.co/mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ6e-mtp
+- openai/plugins: https://github.com/openai/plugins
+- danieldaeschle/rusty-teams: https://github.com/danieldaeschle/rusty-teams</description>
+      <content:encoded><![CDATA[<p>Today we cover the dwindling availability of the Vision Pro, Google&#x27;s $1 billion settlement regarding AI in schools, and new user-control features in Adobe Creative Cloud.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply">Apple Vision Pro availability has reportedly dried up at most of Apple’s stores</a> (The Verge)</li>
+<li><a href="https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/">Google to pay $1B FTC settlement and let kids opt out of AI in schools</a> (Ars Technica)</li>
+<li><a href="https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/">Adobe Photoshop/Lightroom Generative AI Toggle</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://ollama.com/library/nemotron-3.5-decision">Nemotron-3.5-Decision</a> (Local Models)</li>
+<li><a href="https://9to5mac.com/2026/12/16/ipados-27-3-gives-you-a-new-reason-to-open-the-camera-app/">iPadOS 27.3 released with new Camera app features</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/16/beats-solo-buds-firmware-3b326/">Apple releases firmware 3B326 for Beats Solo Buds</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/Zaneris/passenger">Zaneris/passenger</a> (Open Source Pick)</li>
+<li><a href="https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale">This compact 45W power bank with two built-in cables is down to $30</a> (The Verge)</li>
+<li><a href="https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/">LG TV firmware suggests performance tuned for reviews site, not real-life content</a> (Ars Technica)</li>
+<li><a href="https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/">Russia lured foreigners to fight in Ukraine using Silicon Valley&#x27;s AI tools</a> (Ars Technica)</li>
+<li><a href="https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/">Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more</a> (9to5Mac)</li>
+<li><a href="https://9to5mac.com/2026/12/16/daily-december-16-2026/">9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more</a> (9to5Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/">Four States Sue OpenAI, Anthropic and More Over &#x27;Catastrophic&#x27; AI Risks</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/">Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive</a> (TechCrunch)</li>
+<li><a href="https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/">Fintech VC Ribbit Capital eyes $1.5B across three new funds</a> (TechCrunch)</li>
+<li><a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-22">Canada&#x27;s Bill C-22 has received royal assent</a> (Hacker News)</li>
+<li><a href="https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades">CU scientists discover first new land mammal from the US in 8 decades</a> (Hacker News)</li>
+<li><a href="https://huggingface.co/mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ5e-mtp">mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ5e-mtp</a> (Hugging Face MLX Community)</li>
+<li><a href="https://huggingface.co/mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ6e-mtp">mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ6e-mtp</a> (Hugging Face MLX Community)</li>
+<li><a href="https://github.com/openai/plugins">openai/plugins</a> (GitHub Trending (Daily))</li>
+<li><a href="https://github.com/danieldaeschle/rusty-teams">danieldaeschle/rusty-teams</a> (GitHub Trending (Daily))</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-17/silicon-dispatch-2026-12-17.m4a" length="18801033" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1146</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-16: Gemini Mac Goes Free, iOS 27.4 Beta 1, and the New &#x27;Ask&#x27; AI Search</title>
       <itunes:title>2026-12-16: Gemini Mac Goes Free, iOS 27.4 Beta 1, and the New &#x27;Ask&#x27; AI Search</itunes:title>
