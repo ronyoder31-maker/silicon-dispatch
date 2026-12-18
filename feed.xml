@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 02:00:52 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:01:00 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,93 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-18: Silicon Dispatch: NYC Delivery Act, Apple&#x27;s Memory Deal, and New Agentic Models</title>
+      <itunes:title>2026-12-18: Silicon Dispatch: NYC Delivery Act, Apple&#x27;s Memory Deal, and New Agentic Models</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>Today we cover the first US city to regulate Amazon&#x27;s &#x27;last mile&#x27;, Apple&#x27;s $8.5B memory investment, and the release of Ai2&#x27;s new browser-agent models.</itunes:subtitle>
+      <itunes:summary>Today we cover the first US city to regulate Amazon&#x27;s &#x27;last mile&#x27;, Apple&#x27;s $8.5B memory investment, and the release of Ai2&#x27;s new browser-agent models.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- NYC passes Delivery Protection Act: https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon
+- Apple and Micron announce $8.5 billion memory deal: https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/
+- Google Finance iOS App: https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/
+- molmoweb2: https://ollama.com/library/molmoweb2
+- Safari Technology Preview 259 Released: https://www.macrumors.com/2026/12/17/apple-releases-safari-technology-preview-259/
+- iPhone XS Max and 6s Plus Obsolete: https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/
+- mattpocock/skills: https://github.com/mattpocock/skills
+- Dreame drops out of CES 2027 amid signs of financial trouble: https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble
+- OpenAI reportedly delays smart speaker as it mulls potential business use: https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/
+- Celebrate the holidays with this nanoscale Christmas tree: https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/
+- 9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro?: https://9to5mac.com/2026/12/17/daily-december-17-2026/
+- Apple TV just had its biggest year yet: Here’s what you might have missed: https://9to5mac.com/2026/12/17/apple-tv-just-had-its-biggest-year-yet-heres-what-you-might-have-missed/
+- Alleged iPhone 18 Dummy Ditches the Camera Bump: https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump/
+- Tesla Cybercab crash in Texas comes amid robotaxi expansion: https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/
+- Grok offered suicide advice to a man who gambled away his savings, lawsuit says: https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/
+- 0prompt – Automated red-teaming, prompt injection, for LLM endpoints: https://github.com/12123124/0prompt
+- Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed: https://github.com/FedNazar/KittenRed
+- mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ8e-mtp: https://huggingface.co/mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ8e-mtp
+- mlx-community/dust-research-v1-9b-bf16: https://huggingface.co/mlx-community/dust-research-v1-9b-bf16
+- shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice</itunes:summary>
+      <description>Today we cover the first US city to regulate Amazon&#x27;s &#x27;last mile&#x27;, Apple&#x27;s $8.5B memory investment, and the release of Ai2&#x27;s new browser-agent models.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- NYC passes Delivery Protection Act: https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon
+- Apple and Micron announce $8.5 billion memory deal: https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/
+- Google Finance iOS App: https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/
+- molmoweb2: https://ollama.com/library/molmoweb2
+- Safari Technology Preview 259 Released: https://www.macrumors.com/2026/12/17/apple-releases-safari-technology-preview-259/
+- iPhone XS Max and 6s Plus Obsolete: https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/
+- mattpocock/skills: https://github.com/mattpocock/skills
+- Dreame drops out of CES 2027 amid signs of financial trouble: https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble
+- OpenAI reportedly delays smart speaker as it mulls potential business use: https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/
+- Celebrate the holidays with this nanoscale Christmas tree: https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/
+- 9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro?: https://9to5mac.com/2026/12/17/daily-december-17-2026/
+- Apple TV just had its biggest year yet: Here’s what you might have missed: https://9to5mac.com/2026/12/17/apple-tv-just-had-its-biggest-year-yet-heres-what-you-might-have-missed/
+- Alleged iPhone 18 Dummy Ditches the Camera Bump: https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump/
+- Tesla Cybercab crash in Texas comes amid robotaxi expansion: https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/
+- Grok offered suicide advice to a man who gambled away his savings, lawsuit says: https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/
+- 0prompt – Automated red-teaming, prompt injection, for LLM endpoints: https://github.com/12123124/0prompt
+- Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed: https://github.com/FedNazar/KittenRed
+- mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ8e-mtp: https://huggingface.co/mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ8e-mtp
+- mlx-community/dust-research-v1-9b-bf16: https://huggingface.co/mlx-community/dust-research-v1-9b-bf16
+- shanraisshan/claude-code-best-practice: https://github.com/shanraisshan/claude-code-best-practice</description>
+      <content:encoded><![CDATA[<p>Today we cover the first US city to regulate Amazon&#x27;s &#x27;last mile&#x27;, Apple&#x27;s $8.5B memory investment, and the release of Ai2&#x27;s new browser-agent models.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon">NYC passes Delivery Protection Act</a> (The Verge)</li>
+<li><a href="https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/">Apple and Micron announce $8.5 billion memory deal</a> (Ars Technica)</li>
+<li><a href="https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/">Google Finance iOS App</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://ollama.com/library/molmoweb2">molmoweb2</a> (Local Models)</li>
+<li><a href="https://www.macrumors.com/2026/12/17/apple-releases-safari-technology-preview-259/">Safari Technology Preview 259 Released</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/">iPhone XS Max and 6s Plus Obsolete</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/mattpocock/skills">mattpocock/skills</a> (Open Source Pick)</li>
+<li><a href="https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble">Dreame drops out of CES 2027 amid signs of financial trouble</a> (The Verge)</li>
+<li><a href="https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/">OpenAI reportedly delays smart speaker as it mulls potential business use</a> (Ars Technica)</li>
+<li><a href="https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/">Celebrate the holidays with this nanoscale Christmas tree</a> (Ars Technica)</li>
+<li><a href="https://9to5mac.com/2026/12/17/daily-december-17-2026/">9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro?</a> (9to5Mac)</li>
+<li><a href="https://9to5mac.com/2026/12/17/apple-tv-just-had-its-biggest-year-yet-heres-what-you-might-have-missed/">Apple TV just had its biggest year yet: Here’s what you might have missed</a> (9to5Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump/">Alleged iPhone 18 Dummy Ditches the Camera Bump</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/">Tesla Cybercab crash in Texas comes amid robotaxi expansion</a> (TechCrunch)</li>
+<li><a href="https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/">Grok offered suicide advice to a man who gambled away his savings, lawsuit says</a> (TechCrunch)</li>
+<li><a href="https://github.com/12123124/0prompt">0prompt – Automated red-teaming, prompt injection, for LLM endpoints</a> (Hacker News)</li>
+<li><a href="https://github.com/FedNazar/KittenRed">Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed</a> (Hacker News)</li>
+<li><a href="https://huggingface.co/mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ8e-mtp">mlx-community/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-oQ8e-mtp</a> (Hugging Face MLX Community)</li>
+<li><a href="https://huggingface.co/mlx-community/dust-research-v1-9b-bf16">mlx-community/dust-research-v1-9b-bf16</a> (Hugging Face MLX Community)</li>
+<li><a href="https://github.com/shanraisshan/claude-code-best-practice">shanraisshan/claude-code-best-practice</a> (GitHub Trending (Daily))</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-18/silicon-dispatch-2026-12-18.m4a" length="19549997" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1191</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-17: Vision Pro Supply Crunch, AI School Settlement, and Adobe&#x27;s Generative AI Toggle</title>
       <itunes:title>2026-12-17: Vision Pro Supply Crunch, AI School Settlement, and Adobe&#x27;s Generative AI Toggle</itunes:title>
