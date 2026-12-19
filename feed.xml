@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 02:01:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:00:07 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,93 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-19: ChatGPT Goes Live, Apple’s Legal Win, and the Future of AI Search</title>
+      <itunes:title>2026-12-19: ChatGPT Goes Live, Apple’s Legal Win, and the Future of AI Search</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>Today we cover OpenAI&#x27;s new GPT-Live-1.2 model, a surprising $2 legal ruling for Apple, and the EFF&#x27;s push to remove AI from search results.</itunes:subtitle>
+      <itunes:summary>Today we cover OpenAI&#x27;s new GPT-Live-1.2 model, a surprising $2 legal ruling for Apple, and the EFF&#x27;s push to remove AI from search results.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model: https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/
+- Apple Ordered to Pay $2 in Legal Dispute: https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute/
+- EFF calls on Google to let everyone turn off AI in Search: https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
+- Anarlog: https://github.com/fastrepl/anarlog
+- Gemma-SEA-LION-v5-E2B: https://huggingface.co/mlx-community/Gemma-SEA-LION-v5-E2B-4bit
+- iOS 27.3 Redesigned Health App: https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/
+- cinetic: https://github.com/Leonxlnx/cinetic
+- Linux app support fixes one of the Googlebooks’ biggest problems: https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab
+- ChatGPT’s Skydive voice control is now on Windows: https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
+- Chemists turn carbon dioxide from the air into recyclable plastic: https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/
+- PBS station learned “important lessons” after losing access to 50TB of data: https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/
+- 9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update: https://9to5mac.com/2026/12/18/daily-december-18-2026/
+- Apple News+ puzzles are now available in more countries: https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries/
+- Petlibro Luma Review: Three Kittens vs. an Automatic Litter Box With an AI Camera: https://www.macrumors.com/review/petlibro-luma/
+- a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse: https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/
+- Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates: https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/
+- Three bugs in Anthropic&#x27;s verified Rattle parser: https://modulovalue.com/blog/bugs-in-a-verified-parser/
+- LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels: https://arxiv.org/abs/2612.14168
+- mlx-community/Nemotron-SEA-LION-v5-E4B-4bit: https://huggingface.co/mlx-community/Nemotron-SEA-LION-v5-E4B-4bit
+- php/php-src: https://github.com/php/php-src</itunes:summary>
+      <description>Today we cover OpenAI&#x27;s new GPT-Live-1.2 model, a surprising $2 legal ruling for Apple, and the EFF&#x27;s push to remove AI from search results.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model: https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/
+- Apple Ordered to Pay $2 in Legal Dispute: https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute/
+- EFF calls on Google to let everyone turn off AI in Search: https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
+- Anarlog: https://github.com/fastrepl/anarlog
+- Gemma-SEA-LION-v5-E2B: https://huggingface.co/mlx-community/Gemma-SEA-LION-v5-E2B-4bit
+- iOS 27.3 Redesigned Health App: https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/
+- cinetic: https://github.com/Leonxlnx/cinetic
+- Linux app support fixes one of the Googlebooks’ biggest problems: https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab
+- ChatGPT’s Skydive voice control is now on Windows: https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
+- Chemists turn carbon dioxide from the air into recyclable plastic: https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/
+- PBS station learned “important lessons” after losing access to 50TB of data: https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/
+- 9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update: https://9to5mac.com/2026/12/18/daily-december-18-2026/
+- Apple News+ puzzles are now available in more countries: https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries/
+- Petlibro Luma Review: Three Kittens vs. an Automatic Litter Box With an AI Camera: https://www.macrumors.com/review/petlibro-luma/
+- a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse: https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/
+- Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates: https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/
+- Three bugs in Anthropic&#x27;s verified Rattle parser: https://modulovalue.com/blog/bugs-in-a-verified-parser/
+- LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels: https://arxiv.org/abs/2612.14168
+- mlx-community/Nemotron-SEA-LION-v5-E4B-4bit: https://huggingface.co/mlx-community/Nemotron-SEA-LION-v5-E4B-4bit
+- php/php-src: https://github.com/php/php-src</description>
+      <content:encoded><![CDATA[<p>Today we cover OpenAI&#x27;s new GPT-Live-1.2 model, a surprising $2 legal ruling for Apple, and the EFF&#x27;s push to remove AI from search results.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/">ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model</a> (MacRumors)</li>
+<li><a href="https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute/">Apple Ordered to Pay $2 in Legal Dispute</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/">EFF calls on Google to let everyone turn off AI in Search</a> (TechCrunch)</li>
+<li><a href="https://github.com/fastrepl/anarlog">Anarlog</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://huggingface.co/mlx-community/Gemma-SEA-LION-v5-E2B-4bit">Gemma-SEA-LION-v5-E2B</a> (Local Models)</li>
+<li><a href="https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/">iOS 27.3 Redesigned Health App</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/Leonxlnx/cinetic">cinetic</a> (Open Source Pick)</li>
+<li><a href="https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab">Linux app support fixes one of the Googlebooks’ biggest problems</a> (The Verge)</li>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control">ChatGPT’s Skydive voice control is now on Windows</a> (The Verge)</li>
+<li><a href="https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/">Chemists turn carbon dioxide from the air into recyclable plastic</a> (Ars Technica)</li>
+<li><a href="https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/">PBS station learned “important lessons” after losing access to 50TB of data</a> (Ars Technica)</li>
+<li><a href="https://9to5mac.com/2026/12/18/daily-december-18-2026/">9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update</a> (9to5Mac)</li>
+<li><a href="https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries/">Apple News+ puzzles are now available in more countries</a> (9to5Mac)</li>
+<li><a href="https://www.macrumors.com/review/petlibro-luma/">Petlibro Luma Review: Three Kittens vs. an Automatic Litter Box With an AI Camera</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/">a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</a> (TechCrunch)</li>
+<li><a href="https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/">Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates</a> (TechCrunch)</li>
+<li><a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/">Three bugs in Anthropic&#x27;s verified Rattle parser</a> (Hacker News)</li>
+<li><a href="https://arxiv.org/abs/2612.14168">LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels</a> (Hacker News)</li>
+<li><a href="https://huggingface.co/mlx-community/Nemotron-SEA-LION-v5-E4B-4bit">mlx-community/Nemotron-SEA-LION-v5-E4B-4bit</a> (Hugging Face MLX Community)</li>
+<li><a href="https://github.com/php/php-src">php/php-src</a> (GitHub Trending (Daily))</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-19/silicon-dispatch-2026-12-19.m4a" length="18517288" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1128</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-18: Silicon Dispatch: NYC Delivery Act, Apple&#x27;s Memory Deal, and New Agentic Models</title>
       <itunes:title>2026-12-18: Silicon Dispatch: NYC Delivery Act, Apple&#x27;s Memory Deal, and New Agentic Models</itunes:title>
