@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 02:00:44 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:00:11 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,60 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-21: Silicon Dispatch: OpenAI&#x27;s Math Breakthrough &amp; The 2026 Security Surge</title>
+      <itunes:title>2026-12-21: Silicon Dispatch: OpenAI&#x27;s Math Breakthrough &amp; The 2026 Security Surge</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>Today we cover OpenAI&#x27;s latest mathematical milestone, a massive spike in CVEs, and the best local AI models for your M5 Pro Mac mini.</itunes:subtitle>
+      <itunes:summary>Today we cover OpenAI&#x27;s latest mathematical milestone, a massive spike in CVEs, and the best local AI models for your M5 Pro Mac mini.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- OpenAI claims to have solved a Millennium Prize problem: https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
+- Hacks went exponential in 2026: CVEs hit a 32x pace: https://www.petervijeh.com/projects/hacks-and-outages
+- Knolo-core: https://github.com/HiveForensics-AI/knolo-core
+- 3FS: https://github.com/deepseek-ai/3fs
+- Muse-Glimmer-1.5-30B: https://huggingface.co/mlx-community/Muse-Glimmer-1.5-30B-MLX-4bit
+- Mistral-5-Nano: https://ollama.com/library/mistral-5-nano
+- 17-year-old macOS bug discovered: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug
+- Apple Siri Settlement Deadline: https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/
+- jcode: https://github.com/1jehuang/jcode</itunes:summary>
+      <description>Today we cover OpenAI&#x27;s latest mathematical milestone, a massive spike in CVEs, and the best local AI models for your M5 Pro Mac mini.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- OpenAI claims to have solved a Millennium Prize problem: https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
+- Hacks went exponential in 2026: CVEs hit a 32x pace: https://www.petervijeh.com/projects/hacks-and-outages
+- Knolo-core: https://github.com/HiveForensics-AI/knolo-core
+- 3FS: https://github.com/deepseek-ai/3fs
+- Muse-Glimmer-1.5-30B: https://huggingface.co/mlx-community/Muse-Glimmer-1.5-30B-MLX-4bit
+- Mistral-5-Nano: https://ollama.com/library/mistral-5-nano
+- 17-year-old macOS bug discovered: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug
+- Apple Siri Settlement Deadline: https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/
+- jcode: https://github.com/1jehuang/jcode</description>
+      <content:encoded><![CDATA[<p>Today we cover OpenAI&#x27;s latest mathematical milestone, a massive spike in CVEs, and the best local AI models for your M5 Pro Mac mini.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">OpenAI claims to have solved a Millennium Prize problem</a> (The Verge)</li>
+<li><a href="https://www.petervijeh.com/projects/hacks-and-outages">Hacks went exponential in 2026: CVEs hit a 32x pace</a> (Hacker News)</li>
+<li><a href="https://github.com/HiveForensics-AI/knolo-core">Knolo-core</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://github.com/deepseek-ai/3fs">3FS</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://huggingface.co/mlx-community/Muse-Glimmer-1.5-30B-MLX-4bit">Muse-Glimmer-1.5-30B</a> (Local Models)</li>
+<li><a href="https://ollama.com/library/mistral-5-nano">Mistral-5-Nano</a> (Local Models)</li>
+<li><a href="https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug">17-year-old macOS bug discovered</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/">Apple Siri Settlement Deadline</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/1jehuang/jcode">jcode</a> (Open Source Pick)</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-21/silicon-dispatch-2026-12-21.m4a" length="18798375" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1148</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-20: Silicon Dispatch: Apple&#x27;s Agentic Future &amp; The Year in AI</title>
       <itunes:title>2026-12-20: Silicon Dispatch: Apple&#x27;s Agentic Future &amp; The Year in AI</itunes:title>
