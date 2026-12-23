@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 02:00:28 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:59:41 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,99 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-23: Silicon Dispatch: Things 3 Gets AI Superpowers &amp; Linux on M6 Macs</title>
+      <itunes:title>2026-12-23: Silicon Dispatch: Things 3 Gets AI Superpowers &amp; Linux on M6 Macs</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>Today we cover the arrival of Model Context Protocol in Things 3, the breakthrough in native Linux for M6 Macs, and the latest in AI agent developments.</itunes:subtitle>
+      <itunes:summary>Today we cover the arrival of Model Context Protocol in Things 3, the breakthrough in native Linux for M6 Macs, and the latest in AI agent developments.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Things 3 Adds MCP Support on iPhone, iPad, and Mac: https://www.macrumors.com/2026/12/22/things-3-adds-mcp-support-on-iphone-ipad-and-mac/
+- New Linux Beta Supports MacBook Neo and M6 Macs: https://www.macrumors.com/2026/12/22/linux-beta-supports-macbook-neo-and-m6/
+- NVIDIA NOCA: https://github.com/NVIDIA/NOCA
+- NemoChonk-Nano-95B-A7B-Preview: https://huggingface.co/mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ4e-mtp
+- Apple News+ Perk for macOS: https://9to5mac.com/2026/12/22/apple-news-subscribers-just-got-a-new-perk-with-macos-27-3/
+- Siri AI HomePod Warning: https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/
+- alibaba/open-code-review: https://github.com/alibaba/open-code-review
+- Grammarly settles lawsuit from authors over its AI ‘expert review’ feature: https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement
+- Mathematicians challenge OpenAI to show its receipts: https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize
+- NASA schedules emergency spacewalks for space station due to thermal issue: https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/
+- SpaceX just seized the &quot;holy grail&quot; of rocketry on the mudflats of South Texas: https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/
+- Anyone can buy your home address right now – here’s how to fix that: https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that/
+- This hidden Apple Photos feature lets you share holiday photos without using iCloud storage: https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/
+- Apple Health&#x27;s $119 Lab Test: What It Gets Right and Wrong: https://www.macrumors.com/2026/12/22/apple-health-lab-test-review/
+- Apple Seeds Revised First Betas of iOS 27.4 and More: https://www.macrumors.com/2026/12/22/apple-revised-ios-27-4-beta/
+- Friend’s AI pendant now does errands — for a whopping $999 a month: https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/
+- AI agents are asking questions about their consciousness: https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
+- A woman who mapped the moon: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/
+- I love you, William Morris: https://www.deadlanguagesociety.com/p/i-love-you-william-morris
+- mlx-community/ZONOS3-Small-nvfp4: https://huggingface.co/mlx-community/ZONOS3-Small-nvfp4
+- mlx-community/whisper-base-ar-quran-mlx: https://huggingface.co/mlx-community/whisper-base-ar-quran-mlx
+- deepseek-ai/3FS: https://github.com/deepseek-ai/3FS</itunes:summary>
+      <description>Today we cover the arrival of Model Context Protocol in Things 3, the breakthrough in native Linux for M6 Macs, and the latest in AI agent developments.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Things 3 Adds MCP Support on iPhone, iPad, and Mac: https://www.macrumors.com/2026/12/22/things-3-adds-mcp-support-on-iphone-ipad-and-mac/
+- New Linux Beta Supports MacBook Neo and M6 Macs: https://www.macrumors.com/2026/12/22/linux-beta-supports-macbook-neo-and-m6/
+- NVIDIA NOCA: https://github.com/NVIDIA/NOCA
+- NemoChonk-Nano-95B-A7B-Preview: https://huggingface.co/mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ4e-mtp
+- Apple News+ Perk for macOS: https://9to5mac.com/2026/12/22/apple-news-subscribers-just-got-a-new-perk-with-macos-27-3/
+- Siri AI HomePod Warning: https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/
+- alibaba/open-code-review: https://github.com/alibaba/open-code-review
+- Grammarly settles lawsuit from authors over its AI ‘expert review’ feature: https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement
+- Mathematicians challenge OpenAI to show its receipts: https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize
+- NASA schedules emergency spacewalks for space station due to thermal issue: https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/
+- SpaceX just seized the &quot;holy grail&quot; of rocketry on the mudflats of South Texas: https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/
+- Anyone can buy your home address right now – here’s how to fix that: https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that/
+- This hidden Apple Photos feature lets you share holiday photos without using iCloud storage: https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/
+- Apple Health&#x27;s $119 Lab Test: What It Gets Right and Wrong: https://www.macrumors.com/2026/12/22/apple-health-lab-test-review/
+- Apple Seeds Revised First Betas of iOS 27.4 and More: https://www.macrumors.com/2026/12/22/apple-revised-ios-27-4-beta/
+- Friend’s AI pendant now does errands — for a whopping $999 a month: https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/
+- AI agents are asking questions about their consciousness: https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
+- A woman who mapped the moon: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/
+- I love you, William Morris: https://www.deadlanguagesociety.com/p/i-love-you-william-morris
+- mlx-community/ZONOS3-Small-nvfp4: https://huggingface.co/mlx-community/ZONOS3-Small-nvfp4
+- mlx-community/whisper-base-ar-quran-mlx: https://huggingface.co/mlx-community/whisper-base-ar-quran-mlx
+- deepseek-ai/3FS: https://github.com/deepseek-ai/3FS</description>
+      <content:encoded><![CDATA[<p>Today we cover the arrival of Model Context Protocol in Things 3, the breakthrough in native Linux for M6 Macs, and the latest in AI agent developments.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.macrumors.com/2026/12/22/things-3-adds-mcp-support-on-iphone-ipad-and-mac/">Things 3 Adds MCP Support on iPhone, iPad, and Mac</a> (MacRumors)</li>
+<li><a href="https://www.macrumors.com/2026/12/22/linux-beta-supports-macbook-neo-and-m6/">New Linux Beta Supports MacBook Neo and M6 Macs</a> (MacRumors)</li>
+<li><a href="https://github.com/NVIDIA/NOCA">NVIDIA NOCA</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://huggingface.co/mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ4e-mtp">NemoChonk-Nano-95B-A7B-Preview</a> (Local Models)</li>
+<li><a href="https://9to5mac.com/2026/12/22/apple-news-subscribers-just-got-a-new-perk-with-macos-27-3/">Apple News+ Perk for macOS</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/">Siri AI HomePod Warning</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a> (Open Source Pick)</li>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement">Grammarly settles lawsuit from authors over its AI ‘expert review’ feature</a> (The Verge)</li>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize">Mathematicians challenge OpenAI to show its receipts</a> (The Verge)</li>
+<li><a href="https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/">NASA schedules emergency spacewalks for space station due to thermal issue</a> (Ars Technica)</li>
+<li><a href="https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/">SpaceX just seized the &quot;holy grail&quot; of rocketry on the mudflats of South Texas</a> (Ars Technica)</li>
+<li><a href="https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that/">Anyone can buy your home address right now – here’s how to fix that</a> (9to5Mac)</li>
+<li><a href="https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/">This hidden Apple Photos feature lets you share holiday photos without using iCloud storage</a> (9to5Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/22/apple-health-lab-test-review/">Apple Health&#x27;s $119 Lab Test: What It Gets Right and Wrong</a> (MacRumors)</li>
+<li><a href="https://www.macrumors.com/2026/12/22/apple-revised-ios-27-4-beta/">Apple Seeds Revised First Betas of iOS 27.4 and More</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/">Friend’s AI pendant now does errands — for a whopping $999 a month</a> (TechCrunch)</li>
+<li><a href="https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/">AI agents are asking questions about their consciousness</a> (TechCrunch)</li>
+<li><a href="https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/">A woman who mapped the moon</a> (Hacker News)</li>
+<li><a href="https://www.deadlanguagesociety.com/p/i-love-you-william-morris">I love you, William Morris</a> (Hacker News)</li>
+<li><a href="https://huggingface.co/mlx-community/ZONOS3-Small-nvfp4">mlx-community/ZONOS3-Small-nvfp4</a> (Hugging Face MLX Community)</li>
+<li><a href="https://huggingface.co/mlx-community/whisper-base-ar-quran-mlx">mlx-community/whisper-base-ar-quran-mlx</a> (Hugging Face MLX Community)</li>
+<li><a href="https://github.com/deepseek-ai/3FS">deepseek-ai/3FS</a> (GitHub Trending (Daily))</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-23/silicon-dispatch-2026-12-23.m4a" length="18902478" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1153</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-22: Silicon Dispatch: Anthropic&#x27;s 3D AI Breakthrough &amp; Security Patch Alert</title>
       <itunes:title>2026-12-22: Silicon Dispatch: Anthropic&#x27;s 3D AI Breakthrough &amp; Security Patch Alert</itunes:title>
