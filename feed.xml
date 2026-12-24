@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 01:59:41 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:57:37 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,96 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-24: Anthropic&#x27;s AI Math Lockdown &amp; The $12,000 AI Necklace</title>
+      <itunes:title>2026-12-24: Anthropic&#x27;s AI Math Lockdown &amp; The $12,000 AI Necklace</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>We break down Anthropic&#x27;s new model safeguards, the bizarre rise of premium AI wearables, and the latest Apple ecosystem updates for your M5 Pro Mac mini.</itunes:subtitle>
+      <itunes:summary>We break down Anthropic&#x27;s new model safeguards, the bizarre rise of premium AI wearables, and the latest Apple ecosystem updates for your M5 Pro Mac mini.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Claude 5.6 models throttled with &#x27;conservative&#x27; math safeguards: https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now
+- Friend AI pendant pivots to $999/month &#x27;premium&#x27; subscription: https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/
+- n8n: https://github.com/n8n-io/n8n
+- ZONOS3-Small-8bit: https://huggingface.co/mlx-community/ZONOS3-Small-8bit
+- Apple Account age assurance changes for California: https://www.macrumors.com/2026/12/23/apple-account-rules-california/
+- Screen protector warning for iPhone Duo: https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/
+- RuView: https://github.com/ruvnet/RuView
+- The Kobo Libra Colour is a great Kindle alternative that’s $30 off today: https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale
+- Samsung’s new stove will watch your pot so it doesn’t boil over: https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration
+- One of the most intricate planetary missions ever stung by its own complexity: https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/
+- &quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts: https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/
+- Apple details age assurance requirements for California, Alabama rollout paused: https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/
+- Apple says Epic’s document review fails to prove it withheld key records: https://9to5mac.com/2026/12/23/apple-says-epics-document-review-fails-to-prove-it-withheld-key-records/
+- Apple TV Show &#x27;Severance&#x27; Now Has Playing Cards: https://www.macrumors.com/2026/12/23/severance-playing-cards/
+- Inside Anthropic, AI agents run the show and humans try to catch up: https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
+- Palo Alto Networks to acquire Terra Security to tackle AI security threats: https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/
+- Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
+- I Stand with ASML: https://lithowar.com/stand-with-asml/
+- mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ3e-mtp: https://huggingface.co/mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ3e-mtp
+- apache/kafka: https://github.com/apache/kafka
+- solidjs/solid: https://github.com/solidjs/solid</itunes:summary>
+      <description>We break down Anthropic&#x27;s new model safeguards, the bizarre rise of premium AI wearables, and the latest Apple ecosystem updates for your M5 Pro Mac mini.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Claude 5.6 models throttled with &#x27;conservative&#x27; math safeguards: https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now
+- Friend AI pendant pivots to $999/month &#x27;premium&#x27; subscription: https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/
+- n8n: https://github.com/n8n-io/n8n
+- ZONOS3-Small-8bit: https://huggingface.co/mlx-community/ZONOS3-Small-8bit
+- Apple Account age assurance changes for California: https://www.macrumors.com/2026/12/23/apple-account-rules-california/
+- Screen protector warning for iPhone Duo: https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/
+- RuView: https://github.com/ruvnet/RuView
+- The Kobo Libra Colour is a great Kindle alternative that’s $30 off today: https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale
+- Samsung’s new stove will watch your pot so it doesn’t boil over: https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration
+- One of the most intricate planetary missions ever stung by its own complexity: https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/
+- &quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts: https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/
+- Apple details age assurance requirements for California, Alabama rollout paused: https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/
+- Apple says Epic’s document review fails to prove it withheld key records: https://9to5mac.com/2026/12/23/apple-says-epics-document-review-fails-to-prove-it-withheld-key-records/
+- Apple TV Show &#x27;Severance&#x27; Now Has Playing Cards: https://www.macrumors.com/2026/12/23/severance-playing-cards/
+- Inside Anthropic, AI agents run the show and humans try to catch up: https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
+- Palo Alto Networks to acquire Terra Security to tackle AI security threats: https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/
+- Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
+- I Stand with ASML: https://lithowar.com/stand-with-asml/
+- mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ3e-mtp: https://huggingface.co/mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ3e-mtp
+- apache/kafka: https://github.com/apache/kafka
+- solidjs/solid: https://github.com/solidjs/solid</description>
+      <content:encoded><![CDATA[<p>We break down Anthropic&#x27;s new model safeguards, the bizarre rise of premium AI wearables, and the latest Apple ecosystem updates for your M5 Pro Mac mini.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now">Claude 5.6 models throttled with &#x27;conservative&#x27; math safeguards</a> (The Verge)</li>
+<li><a href="https://www.macrumors.com/2026/12/23/friend-ai-necklace-price-increase/">Friend AI pendant pivots to $999/month &#x27;premium&#x27; subscription</a> (The Verge / MacRumors)</li>
+<li><a href="https://github.com/n8n-io/n8n">n8n</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://huggingface.co/mlx-community/ZONOS3-Small-8bit">ZONOS3-Small-8bit</a> (Local Models)</li>
+<li><a href="https://www.macrumors.com/2026/12/23/apple-account-rules-california/">Apple Account age assurance changes for California</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/">Screen protector warning for iPhone Duo</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/ruvnet/RuView">RuView</a> (Open Source Pick)</li>
+<li><a href="https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale">The Kobo Libra Colour is a great Kindle alternative that’s $30 off today</a> (The Verge)</li>
+<li><a href="https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration">Samsung’s new stove will watch your pot so it doesn’t boil over</a> (The Verge)</li>
+<li><a href="https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/">One of the most intricate planetary missions ever stung by its own complexity</a> (Ars Technica)</li>
+<li><a href="https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/">&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts</a> (Ars Technica)</li>
+<li><a href="https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/">Apple details age assurance requirements for California, Alabama rollout paused</a> (9to5Mac)</li>
+<li><a href="https://9to5mac.com/2026/12/23/apple-says-epics-document-review-fails-to-prove-it-withheld-key-records/">Apple says Epic’s document review fails to prove it withheld key records</a> (9to5Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/23/severance-playing-cards/">Apple TV Show &#x27;Severance&#x27; Now Has Playing Cards</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/">Inside Anthropic, AI agents run the show and humans try to catch up</a> (TechCrunch)</li>
+<li><a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/">Palo Alto Networks to acquire Terra Security to tackle AI security threats</a> (TechCrunch)</li>
+<li><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF">Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B</a> (Hacker News)</li>
+<li><a href="https://lithowar.com/stand-with-asml/">I Stand with ASML</a> (Hacker News)</li>
+<li><a href="https://huggingface.co/mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ3e-mtp">mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ3e-mtp</a> (Hugging Face MLX Community)</li>
+<li><a href="https://github.com/apache/kafka">apache/kafka</a> (GitHub Trending (Daily))</li>
+<li><a href="https://github.com/solidjs/solid">solidjs/solid</a> (GitHub Trending (Daily))</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-24/silicon-dispatch-2026-12-24.m4a" length="18851817" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1149</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-23: Silicon Dispatch: Things 3 Gets AI Superpowers &amp; Linux on M6 Macs</title>
       <itunes:title>2026-12-23: Silicon Dispatch: Things 3 Gets AI Superpowers &amp; Linux on M6 Macs</itunes:title>
