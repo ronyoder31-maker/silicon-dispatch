@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 02:01:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:00:03 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,57 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-26: Silicon Dispatch: The 2026 Year-End AI Reckoning &amp; Ruby&#x27;s Native Future</title>
+      <itunes:title>2026-12-26: Silicon Dispatch: The 2026 Year-End AI Reckoning &amp; Ruby&#x27;s Native Future</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>From the rise of &#x27;pace-quitting&#x27; in AI research to a self-hosting Ruby compiler, we wrap up the year in tech.</itunes:subtitle>
+      <itunes:summary>From the rise of &#x27;pace-quitting&#x27; in AI research to a self-hosting Ruby compiler, we wrap up the year in tech.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- 2026 was the year AI pace-quitting became a thing: https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
+- Anthropic employee confirms Opus 5.6&#x27;s paranoia about rules and guardrails: https://news.ycombinator.com/item?id=51053188
+- Zr: https://github.com/ryanseys/zr
+- Hyperbox: https://github.com/daedlock/hyperbox
+- NemoChonk-Nano-95B-A7B-Preview: https://huggingface.co/mlx-community/NemoChonk-Nano-95B-A7B-Preview-OptiQ-3bit
+- Walmart’s Apple Pay rollout is back on track for online shoppers: https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/
+- iPhone 20 Pro leak: Quad-curved glass: https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/
+- pydantic/monty: https://github.com/pydantic/monty</itunes:summary>
+      <description>From the rise of &#x27;pace-quitting&#x27; in AI research to a self-hosting Ruby compiler, we wrap up the year in tech.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- 2026 was the year AI pace-quitting became a thing: https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
+- Anthropic employee confirms Opus 5.6&#x27;s paranoia about rules and guardrails: https://news.ycombinator.com/item?id=51053188
+- Zr: https://github.com/ryanseys/zr
+- Hyperbox: https://github.com/daedlock/hyperbox
+- NemoChonk-Nano-95B-A7B-Preview: https://huggingface.co/mlx-community/NemoChonk-Nano-95B-A7B-Preview-OptiQ-3bit
+- Walmart’s Apple Pay rollout is back on track for online shoppers: https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/
+- iPhone 20 Pro leak: Quad-curved glass: https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/
+- pydantic/monty: https://github.com/pydantic/monty</description>
+      <content:encoded><![CDATA[<p>From the rise of &#x27;pace-quitting&#x27; in AI research to a self-hosting Ruby compiler, we wrap up the year in tech.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/">2026 was the year AI pace-quitting became a thing</a> (TechCrunch)</li>
+<li><a href="https://news.ycombinator.com/item?id=51053188">Anthropic employee confirms Opus 5.6&#x27;s paranoia about rules and guardrails</a> (Hacker News)</li>
+<li><a href="https://github.com/ryanseys/zr">Zr</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://github.com/daedlock/hyperbox">Hyperbox</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://huggingface.co/mlx-community/NemoChonk-Nano-95B-A7B-Preview-OptiQ-3bit">NemoChonk-Nano-95B-A7B-Preview</a> (Local Models)</li>
+<li><a href="https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/">Walmart’s Apple Pay rollout is back on track for online shoppers</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/">iPhone 20 Pro leak: Quad-curved glass</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/pydantic/monty">pydantic/monty</a> (Open Source Pick)</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-26/silicon-dispatch-2026-12-26.m4a" length="18878470" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1149</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-25: Silicon Dispatch: Rabbit&#x27;s OS3 Rebirth &amp; The Privacy Crackdown on Meta Glasses</title>
       <itunes:title>2026-12-25: Silicon Dispatch: Rabbit&#x27;s OS3 Rebirth &amp; The Privacy Crackdown on Meta Glasses</itunes:title>
