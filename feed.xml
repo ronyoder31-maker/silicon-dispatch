@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 02:00:03 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 02:01:00 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,57 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-27: Silicon Dispatch: Apple&#x27;s Touchscreen Pivot &amp; The Rise of Reverse-Engineered APIs</title>
+      <itunes:title>2026-12-27: Silicon Dispatch: Apple&#x27;s Touchscreen Pivot &amp; The Rise of Reverse-Engineered APIs</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>We explore the new touchscreen MacBook Pro, the latest in reverse-engineering tools for your M5 Pro Mac, and the state of AI-powered browser agents.</itunes:subtitle>
+      <itunes:summary>We explore the new touchscreen MacBook Pro, the latest in reverse-engineering tools for your M5 Pro Mac, and the state of AI-powered browser agents.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow: https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/
+- North Korean crypto hacks are reportedly powered by AI and social engineering: https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/
+- Viaduct: https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/
+- reverse-api-engineer: https://github.com/kalil0321/reverse-api-engineer
+- Qwen4-35B-A3B: https://huggingface.co/mlx-community/Qwen4-35B-A3B-Unbound-oQ6h-mtp
+- Apple Watch Ultra 3 All-Time Low: https://www.macrumors.com/2026/12/26/apple-watch-ultra-3-499/
+- Project Bongo Revival?: https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/
+- WholeChip: https://github.com/RavenscarAI/WholeChip</itunes:summary>
+      <description>We explore the new touchscreen MacBook Pro, the latest in reverse-engineering tools for your M5 Pro Mac, and the state of AI-powered browser agents.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow: https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/
+- North Korean crypto hacks are reportedly powered by AI and social engineering: https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/
+- Viaduct: https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/
+- reverse-api-engineer: https://github.com/kalil0321/reverse-api-engineer
+- Qwen4-35B-A3B: https://huggingface.co/mlx-community/Qwen4-35B-A3B-Unbound-oQ6h-mtp
+- Apple Watch Ultra 3 All-Time Low: https://www.macrumors.com/2026/12/26/apple-watch-ultra-3-499/
+- Project Bongo Revival?: https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/
+- WholeChip: https://github.com/RavenscarAI/WholeChip</description>
+      <content:encoded><![CDATA[<p>We explore the new touchscreen MacBook Pro, the latest in reverse-engineering tools for your M5 Pro Mac, and the state of AI-powered browser agents.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/">Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow</a> (9to5Mac)</li>
+<li><a href="https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/">North Korean crypto hacks are reportedly powered by AI and social engineering</a> (TechCrunch)</li>
+<li><a href="https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/">Viaduct</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://github.com/kalil0321/reverse-api-engineer">reverse-api-engineer</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://huggingface.co/mlx-community/Qwen4-35B-A3B-Unbound-oQ6h-mtp">Qwen4-35B-A3B</a> (Local Models)</li>
+<li><a href="https://www.macrumors.com/2026/12/26/apple-watch-ultra-3-499/">Apple Watch Ultra 3 All-Time Low</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/">Project Bongo Revival?</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/RavenscarAI/WholeChip">WholeChip</a> (Open Source Pick)</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-27/silicon-dispatch-2026-12-27.m4a" length="18945965" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1154</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-26: Silicon Dispatch: The 2026 Year-End AI Reckoning &amp; Ruby&#x27;s Native Future</title>
       <itunes:title>2026-12-26: Silicon Dispatch: The 2026 Year-End AI Reckoning &amp; Ruby&#x27;s Native Future</itunes:title>
