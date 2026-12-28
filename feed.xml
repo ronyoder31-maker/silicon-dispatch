@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 02:01:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:00:14 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,57 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-28: Silicon Dispatch: iPhone 20 Pro Leaks &amp; The Rise of Agentic Web Browsing</title>
+      <itunes:title>2026-12-28: Silicon Dispatch: iPhone 20 Pro Leaks &amp; The Rise of Agentic Web Browsing</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>We break down the latest iPhone 20 Pro rumors, new agentic browser tools, and the critical security updates for your Mac workflow.</itunes:subtitle>
+      <itunes:summary>We break down the latest iPhone 20 Pro rumors, new agentic browser tools, and the critical security updates for your Mac workflow.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries: https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/
+- Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’: https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
+- Moltskin-Browser: https://github.com/yushui2022/Moltskin-Browser
+- MinerU: https://github.com/opendatalab/MinerU
+- Muse-Glimmer-1.5-30B: https://ollama.com/library/muse-glimmer-1.5
+- Setting up a new Mac: Essential tips: https://9to5mac.com/2026/12/27/setting-up-a-new-mac/
+- Apple Daruma Wallpapers: https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/
+- Thysrael/Horizon: https://github.com/Thysrael/Horizon</itunes:summary>
+      <description>We break down the latest iPhone 20 Pro rumors, new agentic browser tools, and the critical security updates for your Mac workflow.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries: https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/
+- Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’: https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
+- Moltskin-Browser: https://github.com/yushui2022/Moltskin-Browser
+- MinerU: https://github.com/opendatalab/MinerU
+- Muse-Glimmer-1.5-30B: https://ollama.com/library/muse-glimmer-1.5
+- Setting up a new Mac: Essential tips: https://9to5mac.com/2026/12/27/setting-up-a-new-mac/
+- Apple Daruma Wallpapers: https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/
+- Thysrael/Horizon: https://github.com/Thysrael/Horizon</description>
+      <content:encoded><![CDATA[<p>We break down the latest iPhone 20 Pro rumors, new agentic browser tools, and the critical security updates for your Mac workflow.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/">iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/">Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</a> (TechCrunch)</li>
+<li><a href="https://github.com/yushui2022/Moltskin-Browser">Moltskin-Browser</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://github.com/opendatalab/MinerU">MinerU</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://ollama.com/library/muse-glimmer-1.5">Muse-Glimmer-1.5-30B</a> (Local Models)</li>
+<li><a href="https://9to5mac.com/2026/12/27/setting-up-a-new-mac/">Setting up a new Mac: Essential tips</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/">Apple Daruma Wallpapers</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a> (Open Source Pick)</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-28/silicon-dispatch-2026-12-28.m4a" length="18731469" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1140</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-27: Silicon Dispatch: Apple&#x27;s Touchscreen Pivot &amp; The Rise of Reverse-Engineered APIs</title>
       <itunes:title>2026-12-27: Silicon Dispatch: Apple&#x27;s Touchscreen Pivot &amp; The Rise of Reverse-Engineered APIs</itunes:title>
