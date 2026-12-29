@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 02:00:14 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:00:33 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,57 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-29: Silicon Dispatch: Apple vs. OpenAI Legal Clash &amp; The Year AI Changed Security</title>
+      <itunes:title>2026-12-29: Silicon Dispatch: Apple vs. OpenAI Legal Clash &amp; The Year AI Changed Security</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>We break down the latest legal maneuvers between Apple and OpenAI, the security implications of 2026&#x27;s AI surge, and the best local models for your M5 Pro Mac.</itunes:subtitle>
+      <itunes:summary>We break down the latest legal maneuvers between Apple and OpenAI, the security implications of 2026&#x27;s AI surge, and the best local models for your M5 Pro Mac.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Apple wins document order against OpenAI in trade secret lawsuit: https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/
+- 2026 was the year that AI changed security forever: https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/
+- TextSniper: https://textsniper.app/
+- Muse-Glimmer-1.5-30B: https://huggingface.co/mlx-community/Muse-Glimmer-1.5-30B-OptiQ-4bit
+- Nemotron-Labs-Cascade-3-30B: https://huggingface.co/mlx-community/Nemotron-Labs-Cascade-3-30B-A3B-OptiQ-4bit
+- AirPods Pro 3 firmware bug impacting iPhone storage: https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/
+- DoD removes CXMT from military blocklist: https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/
+- Agent-Reach: https://github.com/Panniantong/Agent-Reach</itunes:summary>
+      <description>We break down the latest legal maneuvers between Apple and OpenAI, the security implications of 2026&#x27;s AI surge, and the best local models for your M5 Pro Mac.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Apple wins document order against OpenAI in trade secret lawsuit: https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/
+- 2026 was the year that AI changed security forever: https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/
+- TextSniper: https://textsniper.app/
+- Muse-Glimmer-1.5-30B: https://huggingface.co/mlx-community/Muse-Glimmer-1.5-30B-OptiQ-4bit
+- Nemotron-Labs-Cascade-3-30B: https://huggingface.co/mlx-community/Nemotron-Labs-Cascade-3-30B-A3B-OptiQ-4bit
+- AirPods Pro 3 firmware bug impacting iPhone storage: https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/
+- DoD removes CXMT from military blocklist: https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/
+- Agent-Reach: https://github.com/Panniantong/Agent-Reach</description>
+      <content:encoded><![CDATA[<p>We break down the latest legal maneuvers between Apple and OpenAI, the security implications of 2026&#x27;s AI surge, and the best local models for your M5 Pro Mac.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/">Apple wins document order against OpenAI in trade secret lawsuit</a> (9to5Mac)</li>
+<li><a href="https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/">2026 was the year that AI changed security forever</a> (Ars Technica)</li>
+<li><a href="https://textsniper.app/">TextSniper</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://huggingface.co/mlx-community/Muse-Glimmer-1.5-30B-OptiQ-4bit">Muse-Glimmer-1.5-30B</a> (Local Models)</li>
+<li><a href="https://huggingface.co/mlx-community/Nemotron-Labs-Cascade-3-30B-A3B-OptiQ-4bit">Nemotron-Labs-Cascade-3-30B</a> (Local Models)</li>
+<li><a href="https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/">AirPods Pro 3 firmware bug impacting iPhone storage</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/">DoD removes CXMT from military blocklist</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/Panniantong/Agent-Reach">Agent-Reach</a> (Open Source Pick)</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-29/silicon-dispatch-2026-12-29.m4a" length="19001256" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1157</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-28: Silicon Dispatch: iPhone 20 Pro Leaks &amp; The Rise of Agentic Web Browsing</title>
       <itunes:title>2026-12-28: Silicon Dispatch: iPhone 20 Pro Leaks &amp; The Rise of Agentic Web Browsing</itunes:title>
