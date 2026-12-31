@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 02:01:34 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:00:36 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,96 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2026-12-31: Gemini Code Breach, AI Safety Settlements, and 2027 Apple Outlook</title>
+      <itunes:title>2026-12-31: Gemini Code Breach, AI Safety Settlements, and 2027 Apple Outlook</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>We break down the FBI&#x27;s investigation into the Gemini code theft, Snapchat&#x27;s new teen safety mandates, and what to expect from Apple in 2027.</itunes:subtitle>
+      <itunes:summary>We break down the FBI&#x27;s investigation into the Gemini code theft, Snapchat&#x27;s new teen safety mandates, and what to expect from Apple in 2027.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- FBI Investigating Theft of Google Gemini AI Code: https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
+- Snapchat Implements 90-Minute Teen Time Limit: https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement
+- Impeccable: https://github.com/pbakaus/impeccable
+- LTX-2.5-22B-Distilled-DiT: https://huggingface.co/mlx-community/LTX-2.5-22B-Distilled-DiT-6bit
+- Apple&#x27;s 2027 Roadmap: AI Glasses and iPhone 20: https://www.macrumors.com/guide/what-to-expect-from-apple-2027/
+- Lidcordion: MacBook as an Instrument: https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion/
+- Firecrawl: https://github.com/firecrawl/firecrawl
+- The EPA won’t pull the plug on its online archive just yet: https://www.theverge.com/policy/1063798/epa-web-archive-delay
+- Trump signs ban on prediction market gambling involving war and death: https://www.theverge.com/news/1063637/death-bets-prediction-market-law
+- Do drummers face higher death risk? An analysis of the Spinal Tap curse: https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/
+- The Trump Administration doesn&#x27;t have a science policy; it has four: https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/
+- Mozilla says Europe’s DMA helped Firefox gain 8 million users: https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/
+- Where iMessage stands as the NSA pushes for post-quantum encryption: https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/
+- Meta&#x27;s AI Chief Apologizes for Calling Humans &#x27;Stupid&#x27; and Using Slur: https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/
+- Is Kalshi stacked against the little guy?: https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/
+- The worst hacks, breaches, and cyberattacks of 2026: https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/
+- The Most Important Question of the Post-AI Era: https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote
+- How to install Anubis on SteamOS: https://xeiaso.net/blog/2026/anubis-steam-deck/
+- mlx-community/LTX-2.5-22B-Distilled-DiT-MXFP4-6bit-8bit-Calibrated: https://huggingface.co/mlx-community/LTX-2.5-22B-Distilled-DiT-MXFP4-6bit-8bit-Calibrated
+- cursor/plugins: https://github.com/cursor/plugins
+- mattpocock/skills: https://github.com/mattpocock/skills</itunes:summary>
+      <description>We break down the FBI&#x27;s investigation into the Gemini code theft, Snapchat&#x27;s new teen safety mandates, and what to expect from Apple in 2027.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- FBI Investigating Theft of Google Gemini AI Code: https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
+- Snapchat Implements 90-Minute Teen Time Limit: https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement
+- Impeccable: https://github.com/pbakaus/impeccable
+- LTX-2.5-22B-Distilled-DiT: https://huggingface.co/mlx-community/LTX-2.5-22B-Distilled-DiT-6bit
+- Apple&#x27;s 2027 Roadmap: AI Glasses and iPhone 20: https://www.macrumors.com/guide/what-to-expect-from-apple-2027/
+- Lidcordion: MacBook as an Instrument: https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion/
+- Firecrawl: https://github.com/firecrawl/firecrawl
+- The EPA won’t pull the plug on its online archive just yet: https://www.theverge.com/policy/1063798/epa-web-archive-delay
+- Trump signs ban on prediction market gambling involving war and death: https://www.theverge.com/news/1063637/death-bets-prediction-market-law
+- Do drummers face higher death risk? An analysis of the Spinal Tap curse: https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/
+- The Trump Administration doesn&#x27;t have a science policy; it has four: https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/
+- Mozilla says Europe’s DMA helped Firefox gain 8 million users: https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/
+- Where iMessage stands as the NSA pushes for post-quantum encryption: https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/
+- Meta&#x27;s AI Chief Apologizes for Calling Humans &#x27;Stupid&#x27; and Using Slur: https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/
+- Is Kalshi stacked against the little guy?: https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/
+- The worst hacks, breaches, and cyberattacks of 2026: https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/
+- The Most Important Question of the Post-AI Era: https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote
+- How to install Anubis on SteamOS: https://xeiaso.net/blog/2026/anubis-steam-deck/
+- mlx-community/LTX-2.5-22B-Distilled-DiT-MXFP4-6bit-8bit-Calibrated: https://huggingface.co/mlx-community/LTX-2.5-22B-Distilled-DiT-MXFP4-6bit-8bit-Calibrated
+- cursor/plugins: https://github.com/cursor/plugins
+- mattpocock/skills: https://github.com/mattpocock/skills</description>
+      <content:encoded><![CDATA[<p>We break down the FBI&#x27;s investigation into the Gemini code theft, Snapchat&#x27;s new teen safety mandates, and what to expect from Apple in 2027.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi">FBI Investigating Theft of Google Gemini AI Code</a> (The Verge)</li>
+<li><a href="https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement">Snapchat Implements 90-Minute Teen Time Limit</a> (The Verge)</li>
+<li><a href="https://github.com/pbakaus/impeccable">Impeccable</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://huggingface.co/mlx-community/LTX-2.5-22B-Distilled-DiT-6bit">LTX-2.5-22B-Distilled-DiT</a> (Local Models)</li>
+<li><a href="https://www.macrumors.com/guide/what-to-expect-from-apple-2027/">Apple&#x27;s 2027 Roadmap: AI Glasses and iPhone 20</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion/">Lidcordion: MacBook as an Instrument</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/firecrawl/firecrawl">Firecrawl</a> (Open Source Pick)</li>
+<li><a href="https://www.theverge.com/policy/1063798/epa-web-archive-delay">The EPA won’t pull the plug on its online archive just yet</a> (The Verge)</li>
+<li><a href="https://www.theverge.com/news/1063637/death-bets-prediction-market-law">Trump signs ban on prediction market gambling involving war and death</a> (The Verge)</li>
+<li><a href="https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/">Do drummers face higher death risk? An analysis of the Spinal Tap curse</a> (Ars Technica)</li>
+<li><a href="https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/">The Trump Administration doesn&#x27;t have a science policy; it has four</a> (Ars Technica)</li>
+<li><a href="https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/">Mozilla says Europe’s DMA helped Firefox gain 8 million users</a> (9to5Mac)</li>
+<li><a href="https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/">Where iMessage stands as the NSA pushes for post-quantum encryption</a> (9to5Mac)</li>
+<li><a href="https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/">Meta&#x27;s AI Chief Apologizes for Calling Humans &#x27;Stupid&#x27; and Using Slur</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/">Is Kalshi stacked against the little guy?</a> (TechCrunch)</li>
+<li><a href="https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/">The worst hacks, breaches, and cyberattacks of 2026</a> (TechCrunch)</li>
+<li><a href="https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote">The Most Important Question of the Post-AI Era</a> (Hacker News)</li>
+<li><a href="https://xeiaso.net/blog/2026/anubis-steam-deck/">How to install Anubis on SteamOS</a> (Hacker News)</li>
+<li><a href="https://huggingface.co/mlx-community/LTX-2.5-22B-Distilled-DiT-MXFP4-6bit-8bit-Calibrated">mlx-community/LTX-2.5-22B-Distilled-DiT-MXFP4-6bit-8bit-Calibrated</a> (Hugging Face MLX Community)</li>
+<li><a href="https://github.com/cursor/plugins">cursor/plugins</a> (GitHub Trending (Daily))</li>
+<li><a href="https://github.com/mattpocock/skills">mattpocock/skills</a> (GitHub Trending (Daily))</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2026-12-31/silicon-dispatch-2026-12-31.m4a" length="19271879" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 03:00:00 +0100</pubDate>
+      <itunes:duration>1175</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-30: Silicon Dispatch: Meta&#x27;s AI Chief&#x27;s &#x27;Stupid&#x27; Humans &amp; The Glibc Root Exploit</title>
       <itunes:title>2026-12-30: Silicon Dispatch: Meta&#x27;s AI Chief&#x27;s &#x27;Stupid&#x27; Humans &amp; The Glibc Root Exploit</itunes:title>
