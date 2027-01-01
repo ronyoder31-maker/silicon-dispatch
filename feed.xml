@@ -8,8 +8,8 @@
     <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <copyright>&#xA9; 2026 Silicon Dispatch</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 02:00:36 +0100</lastBuildDate>
+    <copyright>&#xA9; 2027 Silicon Dispatch</copyright>
+    <lastBuildDate>Fri, 01 Jan 2027 02:00:33 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,57 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2027-01-01: 2027 Kickoff: Apple’s Obsolete Hardware, AI Math Breakthroughs, and the Year Ahead</title>
+      <itunes:title>2027-01-01: 2027 Kickoff: Apple’s Obsolete Hardware, AI Math Breakthroughs, and the Year Ahead</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>We break down the final 2026 tech shifts, the obsolescence of the 15-inch Touch Bar MacBook Pro, and the rise of AI-generated mathematics.</itunes:subtitle>
+      <itunes:summary>We break down the final 2026 tech shifts, the obsolescence of the 15-inch Touch Bar MacBook Pro, and the rise of AI-generated mathematics.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Apple Declares 2019 15-inch MacBook Pro Obsolete: https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/
+- AI is coming up with math that even experts find strange: https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
+- Shannon: https://github.com/KeygraphHQ/shannon
+- Raea (Render Anything Engine): https://github.com/shinyobjectz/raea
+- MiniCPM-o-5.5: https://huggingface.co/openbmb/MiniCPM-o-5_5
+- Mistral-5-Nano: https://ollama.com/library/mistral-5-nano
+- Car Keys in Apple Wallet expands to Chevrolet and GMC: https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/
+- bytedance/deer-flow: https://github.com/bytedance/deer-flow</itunes:summary>
+      <description>We break down the final 2026 tech shifts, the obsolescence of the 15-inch Touch Bar MacBook Pro, and the rise of AI-generated mathematics.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Apple Declares 2019 15-inch MacBook Pro Obsolete: https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/
+- AI is coming up with math that even experts find strange: https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
+- Shannon: https://github.com/KeygraphHQ/shannon
+- Raea (Render Anything Engine): https://github.com/shinyobjectz/raea
+- MiniCPM-o-5.5: https://huggingface.co/openbmb/MiniCPM-o-5_5
+- Mistral-5-Nano: https://ollama.com/library/mistral-5-nano
+- Car Keys in Apple Wallet expands to Chevrolet and GMC: https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/
+- bytedance/deer-flow: https://github.com/bytedance/deer-flow</description>
+      <content:encoded><![CDATA[<p>We break down the final 2026 tech shifts, the obsolescence of the 15-inch Touch Bar MacBook Pro, and the rise of AI-generated mathematics.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/">Apple Declares 2019 15-inch MacBook Pro Obsolete</a> (9to5Mac)</li>
+<li><a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/">AI is coming up with math that even experts find strange</a> (TechCrunch)</li>
+<li><a href="https://github.com/KeygraphHQ/shannon">Shannon</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://github.com/shinyobjectz/raea">Raea (Render Anything Engine)</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://huggingface.co/openbmb/MiniCPM-o-5_5">MiniCPM-o-5.5</a> (Local Models)</li>
+<li><a href="https://ollama.com/library/mistral-5-nano">Mistral-5-Nano</a> (Local Models)</li>
+<li><a href="https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/">Car Keys in Apple Wallet expands to Chevrolet and GMC</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/bytedance/deer-flow">bytedance/deer-flow</a> (Open Source Pick)</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2027-01-01/silicon-dispatch-2027-01-01.m4a" length="18368473" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:00 +0100</pubDate>
+      <itunes:duration>1120</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-31: Gemini Code Breach, AI Safety Settlements, and 2027 Apple Outlook</title>
       <itunes:title>2026-12-31: Gemini Code Breach, AI Safety Settlements, and 2027 Apple Outlook</itunes:title>
