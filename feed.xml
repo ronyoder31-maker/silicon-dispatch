@@ -9,7 +9,7 @@
     <atom:link href="https://ronyoder31-maker.github.io/silicon-dispatch/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <copyright>&#xA9; 2027 Silicon Dispatch</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 02:00:33 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:59:16 +0100</lastBuildDate>
     <itunes:author>Claire &amp; Marcus</itunes:author>
     <itunes:summary>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</itunes:summary>
     <description>A sharp, practical daily tech briefing hosted by Claire and Marcus covering the biggest tech news, AI tools, local open-weight models for Apple Silicon (M5 Pro 64 GB), Mac news, open-source picks, and hands-on tips from the last 24 hours.</description>
@@ -26,6 +26,84 @@
       <title>Silicon Dispatch</title>
       <link>https://ronyoder31-maker.github.io/silicon-dispatch/</link>
     </image>
+    <item>
+      <title>2027-01-02: Plaud Data Breach, 2027 Tech Laws, and New Year Apple Updates</title>
+      <itunes:title>2027-01-02: Plaud Data Breach, 2027 Tech Laws, and New Year Apple Updates</itunes:title>
+      <itunes:author>Claire &amp; Marcus</itunes:author>
+      <itunes:subtitle>We break down the Plaud security incident, the new regulatory landscape for 2027, and the latest Apple product news for your M5 Pro Mac mini.</itunes:subtitle>
+      <itunes:summary>We break down the Plaud security incident, the new regulatory landscape for 2027, and the latest Apple product news for your M5 Pro Mac mini.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Plaud AI Data Breach: https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
+- New Tech Laws of 2027: https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027
+- Motty: https://github.com/t8y2/motty
+- Mistral-5-Flash: https://ollama.com/library/mistral-5-flash
+- Apple New Year Sale in Japan: https://9to5mac.com/2027/01/01/apple-new-year-sale-japan-2027/
+- Apple Retail Store Renovations: https://www.macrumors.com/2027/01/01/three-apple-stores-temporarily-closing/
+- llmfit: https://github.com/AlexsJones/llmfit
+- Google raises Pixel 11 prices by up to $350: https://www.theverge.com/tech/1063999/google-pixel-11-price-hike
+- Exotic quantum vortexes can be modeled with soap bubbles: https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/
+- Bacterial debris can reset cells&#x27; internal clocks: https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/
+- HomeKit Weekly: Aqara’s new smart lights bring Adaptive Lighting indoors and out: https://9to5mac.com/2027/01/01/homekit-weekly-aqaras-new-smart-lights-bring-adaptive-lighting-indoors-and-out/
+- 20 Years Ago, Apple Teased the Biggest Product Launch in Its History: https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch/
+- How to regain control of your feed if you’re sticking with social media: https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/
+- SPACs are back, and robot makers are lining up to use them: https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/
+- Outperforming Rust&#x27;s HashMap with 300 Lines of C: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/
+- Is there anything left in the dream of cold fusion?: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/
+- physicsdolphin/nv-uefi-unlocker: https://github.com/physicsdolphin/nv-uefi-unlocker</itunes:summary>
+      <description>We break down the Plaud security incident, the new regulatory landscape for 2027, and the latest Apple product news for your M5 Pro Mac mini.
+
+Segments: Top Tech News | AI Tools &amp; Apps | Local Models for Mac (M5 Pro 64 GB) | Apple Silicon &amp; Mac News | Open Source Pick | Try This Today
+
+Sources &amp; Links:
+- Plaud AI Data Breach: https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
+- New Tech Laws of 2027: https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027
+- Motty: https://github.com/t8y2/motty
+- Mistral-5-Flash: https://ollama.com/library/mistral-5-flash
+- Apple New Year Sale in Japan: https://9to5mac.com/2027/01/01/apple-new-year-sale-japan-2027/
+- Apple Retail Store Renovations: https://www.macrumors.com/2027/01/01/three-apple-stores-temporarily-closing/
+- llmfit: https://github.com/AlexsJones/llmfit
+- Google raises Pixel 11 prices by up to $350: https://www.theverge.com/tech/1063999/google-pixel-11-price-hike
+- Exotic quantum vortexes can be modeled with soap bubbles: https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/
+- Bacterial debris can reset cells&#x27; internal clocks: https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/
+- HomeKit Weekly: Aqara’s new smart lights bring Adaptive Lighting indoors and out: https://9to5mac.com/2027/01/01/homekit-weekly-aqaras-new-smart-lights-bring-adaptive-lighting-indoors-and-out/
+- 20 Years Ago, Apple Teased the Biggest Product Launch in Its History: https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch/
+- How to regain control of your feed if you’re sticking with social media: https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/
+- SPACs are back, and robot makers are lining up to use them: https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/
+- Outperforming Rust&#x27;s HashMap with 300 Lines of C: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/
+- Is there anything left in the dream of cold fusion?: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/
+- physicsdolphin/nv-uefi-unlocker: https://github.com/physicsdolphin/nv-uefi-unlocker</description>
+      <content:encoded><![CDATA[<p>We break down the Plaud security incident, the new regulatory landscape for 2027, and the latest Apple product news for your M5 Pro Mac mini.</p>
+<p><strong>Segments:</strong> Top Tech News · AI Tools &amp; Apps · Local Models for Mac (M5 Pro 64 GB) · Apple Silicon &amp; Mac News · Open Source Pick · Try This Today</p>
+<h4>Sources &amp; Links</h4><ul>
+<li><a href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder">Plaud AI Data Breach</a> (The Verge)</li>
+<li><a href="https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027">New Tech Laws of 2027</a> (The Verge)</li>
+<li><a href="https://github.com/t8y2/motty">Motty</a> (AI Tools &amp; Apps)</li>
+<li><a href="https://ollama.com/library/mistral-5-flash">Mistral-5-Flash</a> (Local Models)</li>
+<li><a href="https://9to5mac.com/2027/01/01/apple-new-year-sale-japan-2027/">Apple New Year Sale in Japan</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://www.macrumors.com/2027/01/01/three-apple-stores-temporarily-closing/">Apple Retail Store Renovations</a> (Apple Silicon &amp; Mac)</li>
+<li><a href="https://github.com/AlexsJones/llmfit">llmfit</a> (Open Source Pick)</li>
+<li><a href="https://www.theverge.com/tech/1063999/google-pixel-11-price-hike">Google raises Pixel 11 prices by up to $350</a> (The Verge)</li>
+<li><a href="https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/">Exotic quantum vortexes can be modeled with soap bubbles</a> (Ars Technica)</li>
+<li><a href="https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/">Bacterial debris can reset cells&#x27; internal clocks</a> (Ars Technica)</li>
+<li><a href="https://9to5mac.com/2027/01/01/homekit-weekly-aqaras-new-smart-lights-bring-adaptive-lighting-indoors-and-out/">HomeKit Weekly: Aqara’s new smart lights bring Adaptive Lighting indoors and out</a> (9to5Mac)</li>
+<li><a href="https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch/">20 Years Ago, Apple Teased the Biggest Product Launch in Its History</a> (MacRumors)</li>
+<li><a href="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/">How to regain control of your feed if you’re sticking with social media</a> (TechCrunch)</li>
+<li><a href="https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/">SPACs are back, and robot makers are lining up to use them</a> (TechCrunch)</li>
+<li><a href="https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/">Outperforming Rust&#x27;s HashMap with 300 Lines of C</a> (Hacker News)</li>
+<li><a href="https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/">Is there anything left in the dream of cold fusion?</a> (Hacker News)</li>
+<li><a href="https://github.com/physicsdolphin/nv-uefi-unlocker">physicsdolphin/nv-uefi-unlocker</a> (GitHub Trending (Daily))</li>
+</ul>]]></content:encoded>
+      <enclosure url="https://github.com/ronyoder31-maker/silicon-dispatch/releases/download/ep-2027-01-02/silicon-dispatch-2027-01-02.m4a" length="18952146" type="audio/x-m4a"/>
+      <guid isPermaLink="false">silicon-dispatch-ep-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 03:00:00 +0100</pubDate>
+      <itunes:duration>1155</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://ronyoder31-maker.github.io/silicon-dispatch/cover.jpg"/>
+    </item>
     <item>
       <title>2027-01-01: 2027 Kickoff: Apple’s Obsolete Hardware, AI Math Breakthroughs, and the Year Ahead</title>
       <itunes:title>2027-01-01: 2027 Kickoff: Apple’s Obsolete Hardware, AI Math Breakthroughs, and the Year Ahead</itunes:title>
